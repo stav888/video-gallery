@@ -15,8 +15,8 @@
   .repo-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
   .rail .repo-row{padding:10px 0;border-top:1px solid #ddd}
   .rail-list .repo-row:first-child{border-top:0}
-  .sortby{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#555;margin:0 0 8px}
-  .sortby select{font:inherit;color:#111;background:#fff;border:1px solid #ddd;border-radius:4px;padding:4px 6px}
+  .sortby{display:block;width:100%;margin:0 0 8px;font:inherit;font-size:12px;color:#111;background:#fff;border:1px solid #ddd;border-radius:4px;padding:6px 8px;cursor:pointer;text-align:left}
+  .sortby:hover{border-color:#111}
   .meta{display:flex;gap:8px;align-items:baseline;flex:none}
   .count{color:#555;font-size:12px;white-space:nowrap}
   .stars{color:#666;font-size:12px;white-space:nowrap}
@@ -151,12 +151,7 @@
 </div>
 <aside class="rail">
   <h2>All repos</h2>
-  <label class="sortby">Sort by
-    <select id="repo-sort" aria-label="Sort repos by">
-      <option value="videos">Related videos</option>
-      <option value="stars">Stars</option>
-    </select>
-  </label>
+  <button type="button" id="repo-sort" class="sortby">Related videos</button>
   <div class="rail-list">
   <a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/<wbr>claude-real-video</a>
   <a href="https://github.com/excalidraw/excalidraw">excalidraw/<wbr>excalidraw</a>
@@ -239,24 +234,31 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     meta.className = 'meta';
     var inRail = !!(a.closest && a.closest('.rail'));
     var n = counts[repo] || 0;
-    if (inRail && n) {
+    if (n) {
       var count = document.createElement('span');
       count.className = 'count';
-      count.textContent = n + (n === 1 ? ' video' : ' videos');
+      count.textContent = inRail ? (n + (n === 1 ? ' video' : ' videos')) : String(n);
       meta.appendChild(count);
     }
-    var star = document.createElement('span');
-    star.className = 'stars';
-    star.setAttribute('data-repo', repo);
-    meta.appendChild(star);
+    if (inRail) {
+      var star = document.createElement('span');
+      star.className = 'stars';
+      star.setAttribute('data-repo', repo);
+      meta.appendChild(star);
+    }
     row.appendChild(meta);
     if (wanted.indexOf(repo) < 0) wanted.push(repo);
   });
   var sortKey = 'gallery-repo-sort';
-  var sortSelect = document.getElementById('repo-sort');
+  var sortBtn = document.getElementById('repo-sort');
+  var sortMode = 'videos';
   var savedSort = '';
   try { savedSort = localStorage.getItem(sortKey) || ''; } catch (e) { savedSort = ''; }
-  if (savedSort === 'stars' || savedSort === 'videos') sortSelect.value = savedSort;
+  if (savedSort === 'stars' || savedSort === 'videos') sortMode = savedSort;
+  function paintSort() {
+    sortBtn.textContent = sortMode === 'stars' ? 'Stars' : 'Related videos';
+  }
+  paintSort();
   function videoCount(row) {
     var c = row.querySelector('.count');
     var n = c ? parseInt(c.textContent, 10) : 0;
@@ -277,8 +279,8 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     document.querySelectorAll('.card .repos').forEach(function (box) {
       var rows = Array.prototype.slice.call(box.querySelectorAll('.repo-row'));
       rows.sort(function (a, b) {
-        var as = starCount(a), bs = starCount(b);
-        if (bs !== as) return bs - as;
+        var av = videoCount(a), bv = videoCount(b);
+        if (bv !== av) return bv - av;
         return byName(a, b);
       });
       rows.forEach(function (row) { box.appendChild(row); });
@@ -286,7 +288,7 @@ document.querySelectorAll('.stage').forEach(function (stage) {
   }
   function sortRail() {
     var list = document.querySelector('.rail-list');
-    var mode = sortSelect.value === 'stars' ? 'stars' : 'videos';
+    var mode = sortMode === 'stars' ? 'stars' : 'videos';
     var rows = Array.prototype.slice.call(list.querySelectorAll('.repo-row'));
     rows.sort(function (a, b) {
       if (mode === 'stars') {
@@ -300,8 +302,10 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     });
     rows.forEach(function (row) { list.appendChild(row); });
   }
-  sortSelect.addEventListener('change', function () {
-    try { localStorage.setItem(sortKey, sortSelect.value); } catch (e) {}
+  sortBtn.addEventListener('click', function () {
+    sortMode = sortMode === 'stars' ? 'videos' : 'stars';
+    paintSort();
+    try { localStorage.setItem(sortKey, sortMode); } catch (e) {}
     sortRail();
   });
   var key = 'gallery-stars-v1';
