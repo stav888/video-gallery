@@ -7,19 +7,26 @@
 <style>
   body{margin:0;background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif}
   h1{text-align:center;font-size:24px;margin:24px 0}
-  .layout{display:flex;align-items:flex-start;gap:24px;max-width:1600px;margin:0 auto;padding:0 24px 40px}
+  .layout{display:flex;align-items:flex-start;gap:16px;max-width:none;margin:0;padding:0 12px 32px}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0;max-width:none;margin:0;flex:1;min-width:0}
-  .rail{width:280px;flex:none;border-left:1px solid #ddd;padding-left:20px;position:sticky;top:16px}
+  .rail{width:340px;flex:none;border-left:1px solid #ddd;padding-left:16px;position:sticky;top:16px}
   .rail h2{font-size:14px;margin:0 0 8px}
-  .rail a{display:block;color:#0b5cd5;font-size:14px;line-height:1.4;padding:10px 0;border-top:1px solid #ddd;text-decoration:none;overflow-wrap:break-word}
-  .rail a:first-of-type{border-top:0}
+  .rail a{display:block;color:#0b5cd5;font-size:14px;line-height:1.4;padding:0;border:0;text-decoration:none;overflow-wrap:anywhere;min-width:0;flex:1}
+  .repo-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .rail .repo-row{padding:10px 0;border-top:1px solid #ddd}
+  .rail .repo-row:first-of-type{border-top:0}
+  .meta{display:flex;gap:8px;align-items:baseline;flex:none}
+  .count{color:#555;font-size:12px;white-space:nowrap}
+  .stars{color:#666;font-size:12px;white-space:nowrap}
+  .stars:empty{display:none}
   @media(max-width:900px){.layout{flex-direction:column}.rail{width:auto;border-left:0;border-top:1px solid #ddd;padding:16px 0 0}}
   @media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.grid{grid-template-columns:1fr}}
   .card{border:1px solid #ddd;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:10px;text-align:left}
   .card h2{font-size:16px;margin:0}
   .brief{font-size:14px;line-height:1.5;margin:0}
-  .repos a{display:block;color:#0b5cd5;word-break:break-all;padding:3px 0}
+  .repos a{color:#0b5cd5;word-break:break-all;padding:0;text-decoration:none}
+  .repos .repo-row{padding:4px 0}
   .stage.land{aspect-ratio:16/9}
   .stage.port{aspect-ratio:4/5}
   .src{display:inline-flex;width:22px;height:22px;color:#111;line-height:0}
@@ -188,6 +195,80 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     else video.pause();
   });
 });
+(function () {
+  function repoOf(a) {
+    var m = a.href.match(/github\.com\/([^\/?#]+)\/([^\/?#]+)/i);
+    return m ? (m[1] + '/' + m[2]).toLowerCase() : '';
+  }
+  var counts = {};
+  document.querySelectorAll('.card .repos a[href*="github.com/"]').forEach(function (a) {
+    var repo = repoOf(a);
+    if (!repo) return;
+    counts[repo] = (counts[repo] || 0) + 1;
+  });
+  var links = document.querySelectorAll('a[href*="github.com/"]');
+  var wanted = [];
+  links.forEach(function (a) {
+    var repo = repoOf(a);
+    if (!repo) return;
+    var row = document.createElement('div');
+    row.className = 'repo-row';
+    a.parentNode.insertBefore(row, a);
+    row.appendChild(a);
+    var meta = document.createElement('span');
+    meta.className = 'meta';
+    var n = counts[repo] || 0;
+    if (n) {
+      var count = document.createElement('span');
+      count.className = 'count';
+      count.textContent = n + (n === 1 ? ' video' : ' videos');
+      meta.appendChild(count);
+    }
+    var star = document.createElement('span');
+    star.className = 'stars';
+    star.setAttribute('data-repo', repo);
+    meta.appendChild(star);
+    row.appendChild(meta);
+    if (wanted.indexOf(repo) < 0) wanted.push(repo);
+  });
+  var key = 'gallery-stars-v1';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { saved = {}; }
+  function label(n) {
+    return '\u2605 ' + new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
+  }
+  function paint(map) {
+    document.querySelectorAll('.stars').forEach(function (el) {
+      var hit = map[el.getAttribute('data-repo')];
+      if (hit && typeof hit.n === 'number') el.textContent = label(hit.n);
+    });
+  }
+  paint(saved);
+  var fresh = wanted.filter(function (repo) {
+    var hit = saved[repo.toLowerCase()];
+    return !hit || Date.now() - hit.t > 15 * 60 * 1000;
+  });
+  var i = 0;
+  function next() {
+    if (i >= fresh.length) {
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
+      paint(saved);
+      return;
+    }
+    var batch = fresh.slice(i, i + 6);
+    i += 6;
+    Promise.all(batch.map(function (repo) {
+      return fetch('https://api.github.com/repos/' + repo, {
+        headers: { 'Accept': 'application/vnd.github+json' }
+      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+        if (data && typeof data.stargazers_count === 'number') {
+          saved[repo.toLowerCase()] = { n: data.stargazers_count, t: Date.now() };
+        }
+      }).catch(function () {});
+    })).then(next);
+  }
+  if (fresh.length) next();
+})();
 </script>
 </body>
 </html>
