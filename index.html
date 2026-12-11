@@ -7,7 +7,13 @@
 <style>
   body{margin:0;background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif}
   h1{text-align:center;font-size:24px;margin:24px 0}
-  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0 24px 40px;max-width:1400px;margin:0 auto}
+  .layout{display:flex;align-items:flex-start;gap:24px;max-width:1600px;margin:0 auto;padding:0 24px 40px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0;max-width:none;margin:0;flex:1;min-width:0}
+  .rail{width:280px;flex:none;border-left:1px solid #ddd;padding-left:20px;position:sticky;top:16px}
+  .rail h2{font-size:14px;margin:0 0 8px}
+  .rail a{display:block;color:#0b5cd5;font-size:14px;line-height:1.4;padding:10px 0;border-top:1px solid #ddd;text-decoration:none;overflow-wrap:break-word}
+  .rail a:first-of-type{border-top:0}
+  @media(max-width:900px){.layout{flex-direction:column}.rail{width:auto;border-left:0;border-top:1px solid #ddd;padding:16px 0 0}}
   @media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.grid{grid-template-columns:1fr}}
   .card{border:1px solid #ddd;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:10px;text-align:left}
@@ -26,6 +32,7 @@
 </head>
 <body>
 <h1>Video Gallery</h1>
+<div class="layout">
 <div class="grid">
   <div class="card">
     <div class="stage">
@@ -39,6 +46,23 @@
     <div class="rlabel">GitHub repos</div>
     <div class="none">None found</div>
   </div>
+  <div class="card">
+    <div class="stage">
+      <video class="player" controls playsinline preload="metadata" poster="thumbs/reel-DgtKBkZhMPN.jpg" data-local="videos/reel-DgtKBkZhMPN.mp4" data-remote="https://instagram.fhfa1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPVybTt9oJVaOCuFcRWqDkok-RKniMt0dqH1txyMOLUmT9t2f5BIEmnCZ0x9hrKUphkEfv7SvK8v3NC4YAfSw9N0pit3m2yOZbxnQObtMnRVw.mp4?_nc_cat=104&amp;_nc_oc=AdoY5DWZYMJxJZqDfyCfmGFd5yw2AR9PQ8xgEgXxQnZ5JvI6Dm4TWqYeVVrB40xRHFg&amp;_nc_sid=9ca052&amp;_nc_ht=instagram.fhfa1-1.fna.fbcdn.net&amp;_nc_ohc=Oz5IBWHG52wQ7kNvwEYoO-E&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTkwMjc0NDU0NDA3MzI1NiwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwiYml0cmF0ZSI6MTQ2MTE2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=hb7NM2BIuAjMeXO7I9ttag&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=Uzj37sNzNoQvH6jJnWk7v_OmIFoKVqPC8ZgqI4Z8uPF5ci5gRAr3QUpRzz8ODTbu8BLIFUXL92TeMh5N2Qb5g86D2C1L_CVg8hFcWze930aYNf0dKB22gXR0oQ4&amp;oh=00_AQW3XmBd7eg6fAwxhzpSvDqUICenImtv-6GH5FhtLOJIQg&amp;oe=6B21ECA8"></video>
+      <button type="button" class="hit" aria-label="Play or pause"></button>
+    </div>
+    <h2>Reel: let an AI watch a video (gittrend.io)</h2>
+    <p class="brief">A free local tool, claude-real-video, that lets an AI watch a video instead of only reading the transcript. It grabs every scene change from a link or a local file, drops duplicate frames, and transcribes the audio, so Claude gets the meaningful pictures and a clean transcript. One pip command. Processing stays on your machine unless you choose to share it. The reel asks viewers to comment VIDEO for the repo link.</p>
+    <a class="src" href="https://www.instagram.com/reel/DgtKBkZhMPN/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg></a>
+    <hr>
+    <div class="rlabel">GitHub repos</div>
+    <div class="repos"><a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/claude-real-video</a></div>
+  </div>
+</div>
+<aside class="rail">
+  <h2>All repos</h2>
+  <a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/<wbr>claude-real-video</a>
+</aside>
 </div>
 <script>
 document.querySelectorAll('.stage').forEach(function (stage) {
