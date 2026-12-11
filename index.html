@@ -17,10 +17,11 @@
   .repo-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
   .rail .repo-row{padding:10px 6px;margin:0 -6px;border-top:1px solid #ddd;border-radius:4px;cursor:pointer}
   .rail .repo-row.on{background:#f2f2f2}
-  .rail .repo-row a{pointer-events:none}
   .rail-list .repo-row:first-child{border-top:0}
   .sortby{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#555;margin:0 0 8px}
+  .sortby .sort-actions{display:flex;align-items:center;gap:6px}
   .sortby button{font:inherit;font-size:12px;color:#111;background:#fff;border:1px solid #ddd;border-radius:4px;padding:4px 6px;cursor:pointer}
+  .sortby button[hidden]{display:none}
   .meta{display:flex;gap:8px;align-items:baseline;flex:none}
   .count{color:#555;font-size:12px;white-space:nowrap}
   .stars{color:#666;font-size:12px;white-space:nowrap}
@@ -175,7 +176,10 @@
 <aside class="rail">
   <h2>All repos <span id="repo-total"></span></h2>
   <div class="sortby">Sort by
-    <button type="button" id="repo-sort">Related videos</button>
+    <span class="sort-actions">
+      <button type="button" id="repo-clear" hidden>Clear</button>
+      <button type="button" id="repo-sort">Related videos</button>
+    </span>
   </div>
   <div class="rail-list">
   <a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/<wbr>claude-real-video</a>
@@ -336,7 +340,8 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     try { localStorage.setItem(sortKey, sortMode); } catch (e) {}
     sortRail();
   });
-  var picked = '';
+  var picked = {};
+  var clearBtn = document.getElementById('repo-clear');
   function cardHas(card, repo) {
     var hit = false;
     card.querySelectorAll('.repos a[href*="github.com/"]').forEach(function (a) {
@@ -344,35 +349,43 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     });
     return hit;
   }
+  function chosen() {
+    var list = [];
+    Object.keys(picked).forEach(function (repo) {
+      if (picked[repo]) list.push(repo);
+    });
+    return list;
+  }
   function applyFilter() {
+    var repos = chosen();
     document.querySelectorAll('.card').forEach(function (card) {
-      var hide = !!(picked && !cardHas(card, picked));
-      card.hidden = hide;
-      card.classList.toggle('is-hidden', hide);
+      var match = !repos.length || repos.some(function (repo) { return cardHas(card, repo); });
+      card.hidden = !match;
+      card.classList.toggle('is-hidden', !match);
     });
     document.querySelectorAll('.rail-list .repo-row').forEach(function (row) {
       var el = row.querySelector('.stars');
       var repo = el ? el.getAttribute('data-repo') : '';
-      var on = repo === picked;
+      var on = !!picked[repo];
       row.classList.toggle('on', on);
       row.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    if (clearBtn) clearBtn.hidden = !repos.length;
   }
   document.querySelectorAll('.rail-list .repo-row').forEach(function (row) {
-    row.setAttribute('role', 'button');
-    row.tabIndex = 0;
     row.addEventListener('click', function (e) {
-      e.preventDefault();
+      if (e.target.closest && e.target.closest('a')) return;
       var el = row.querySelector('.stars');
       var repo = el ? el.getAttribute('data-repo') : '';
-      picked = picked === repo ? '' : repo;
+      if (!repo) return;
+      if (picked[repo]) delete picked[repo];
+      else picked[repo] = true;
       applyFilter();
     });
-    row.addEventListener('keydown', function (e) {
-      if (e.key !== 'Enter' && e.key !== ' ') return;
-      e.preventDefault();
-      row.click();
-    });
+  });
+  if (clearBtn) clearBtn.addEventListener('click', function () {
+    picked = {};
+    applyFilter();
   });
   var key = 'gallery-stars-v1';
   var saved = {};
