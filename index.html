@@ -11,7 +11,8 @@
   .layout{display:flex;align-items:flex-start;gap:16px;max-width:none;margin:0;padding:0 12px 32px}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0;max-width:none;margin:0;flex:1;min-width:0}
   .rail{width:340px;flex:none;border-left:1px solid #ddd;padding-left:16px;position:sticky;top:16px}
-  .rail h2{font-size:14px;margin:0 0 8px}
+  .rail h2{font-size:14px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+  .rail h2 span{color:#555;font-weight:normal}
   .rail a{display:block;color:#0b5cd5;font-size:14px;line-height:1.4;padding:0;border:0;text-decoration:none;overflow-wrap:anywhere;min-width:0;flex:1}
   .repo-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
   .rail .repo-row{padding:10px 0;border-top:1px solid #ddd}
@@ -169,7 +170,7 @@
   </div>
 </div>
 <aside class="rail">
-  <h2>All repos</h2>
+  <h2>All repos <span id="repo-total"></span></h2>
   <div class="sortby">Sort by
     <button type="button" id="repo-sort">Related videos</button>
   </div>
@@ -335,8 +336,19 @@ document.querySelectorAll('.stage').forEach(function (stage) {
   var key = 'gallery-stars-v1';
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) { saved = {}; }
+  var totalEl = document.getElementById('repo-total');
+  if (totalEl) totalEl.textContent = document.querySelectorAll('.rail-list .repo-row').length;
   function label(n) {
     return '\u2605 ' + new Intl.NumberFormat('en', { notation: 'compact', maximumFractionDigits: 1 }).format(n);
+  }
+  function parseStars(message) {
+    var m = String(message || '').trim().toLowerCase().replace(/,/g, '').match(/^([0-9]*\.?[0-9]+)([kmb])?$/);
+    if (!m) return null;
+    var n = parseFloat(m[1]);
+    if (m[2] === 'k') n *= 1000;
+    else if (m[2] === 'm') n *= 1000000;
+    else if (m[2] === 'b') n *= 1000000000;
+    return Math.round(n);
   }
   function paint(map) {
     document.querySelectorAll('.stars').forEach(function (el) {
@@ -365,7 +377,15 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     Promise.all(batch.map(function (repo) {
       return fetch('https://api.github.com/repos/' + repo, {
         headers: { 'Accept': 'application/vnd.github+json' }
-      }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+      }).then(function (r) {
+        if (r.ok) return r.json();
+        return fetch('https://img.shields.io/github/stars/' + repo + '.json').then(function (s) {
+          return s.ok ? s.json() : null;
+        }).then(function (badge) {
+          var n = badge && parseStars(badge.message);
+          return typeof n === 'number' ? { stargazers_count: n } : null;
+        });
+      }).then(function (data) {
         if (data && typeof data.stargazers_count === 'number') {
           saved[repo.toLowerCase()] = { n: data.stargazers_count, t: Date.now() };
         }
