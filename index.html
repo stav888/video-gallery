@@ -27,7 +27,7 @@
 <h1>Video Gallery</h1>
 <div class="grid" id="grid"></div>
 <script>
-fetch('videos.json').then(r=>r.json()).then(list=>{
+Promise.resolve(/*DATA*/[{"title": "Reel: Vox-style animation built with Claude (eightsenses.media)", "brief": "A Claude Skill that generates a Vox-style animation: torn-paper collage worlds with a camera flying through them, all built in code and timed to the voiceover. Pencil sketch on the left, final result on the right. Per the caption, comment EDIT to get the link to the skill (Gumroad, link in the creator's profile). No GitHub repo found.", "repos": [], "url": "https://www.instagram.com/reel/Dgr4uCnBw2I/", "thumb": "thumbs/reel-Dgr4uCnBw2I.jpg"}]/*END*/).then(list=>{
   const g=document.getElementById('grid');
   if(!list.length){g.outerHTML='<div class="empty">No videos yet</div>';return}
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
