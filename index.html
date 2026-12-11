@@ -14,7 +14,9 @@
   .rail a{display:block;color:#0b5cd5;font-size:14px;line-height:1.4;padding:0;border:0;text-decoration:none;overflow-wrap:anywhere;min-width:0;flex:1}
   .repo-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
   .rail .repo-row{padding:10px 0;border-top:1px solid #ddd}
-  .rail .repo-row:first-of-type{border-top:0}
+  .rail-list .repo-row:first-child{border-top:0}
+  .sortby{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:#555;margin:0 0 8px}
+  .sortby select{font:inherit;color:#111;background:#fff;border:1px solid #ddd;border-radius:4px;padding:4px 6px}
   .meta{display:flex;gap:8px;align-items:baseline;flex:none}
   .count{color:#555;font-size:12px;white-space:nowrap}
   .stars{color:#666;font-size:12px;white-space:nowrap}
@@ -43,7 +45,7 @@
 <h1>Video Gallery</h1>
 <div class="layout">
 <div class="grid">
-  <div class="card">
+  <div class="card" data-added="2026-12-11T14:47:57Z">
     <div class="stage">
       <video class="player" controls playsinline preload="metadata" poster="thumbs/reel-Dgr4uCnBw2I.jpg" data-local="videos/reel-Dgr4uCnBw2I.mp4" data-remote="https://video.xx.fbcdn.net/o1/v/t2/f2/m86/AQOmsbA17Hbws7tI5pkQCa8B1xrS4oCcg3hPtaiWYibc5Cz6LTWW5H9dpDNmFPhaDeRrfqYLXIsTLZCzBD7fQd5nndJxqmJZSnQx6mU.mp4?_nc_cat=106&amp;_nc_oc=AdrpM4AzTNjjaQdZob4fmSRVrMYT3e2niFgJmaRKcqHGOggD4nNg5iAV_oeGnQLSH4c&amp;_nc_sid=5e9851&amp;_nc_ht=instagram.ftlv1-1.fna.fbcdn.net&amp;_nc_ohc=_jYqYECWr5oQ7kNvwER30b7&amp;efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE2MzM0MTkxNDM4NzIxNSwiYXNzZXRfYWdlX2RheXMiOjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;vs=60e3f74ce51d8560&amp;_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RjNGNTVCMTI2QkE0MDQ2QjhGQzUzRTY0RjAyRDNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UxNTZGOTc3ODIzRDQzRUVCRjE3NzMyQUY5MDBEODlDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaezK2liePXBxUCKAJDMywXQC4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&amp;_nc_gid=QwpvaG8y7XjLRI9XOVSFZw&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=U9vN1VA_2XncW9xY2DSWXkpBc0N5Z2AYe4H5b9K6e33aNIebW_AHHODKcfDUK0v2Lwrb1BoisV_3Eb_teWf6asswVns4JURJ0g4Up8ZZvhbRbSpFB8bDIpYB1uE&amp;oh=00_AQXU1RMwbdSjHi3clBcq232lPXFYvuu5GzLsFoywIHTxhg&amp;oe=6B1E16E7"></video>
       <button type="button" class="hit" aria-label="Play or pause"></button>
@@ -55,7 +57,7 @@
     <div class="rlabel">GitHub repos</div>
     <div class="none">None found</div>
   </div>
-  <div class="card">
+  <div class="card" data-added="2026-12-11T16:41:51Z">
     <div class="stage">
       <video class="player" controls playsinline preload="metadata" poster="thumbs/reel-DgtKBkZhMPN.jpg" data-local="videos/reel-DgtKBkZhMPN.mp4" data-remote="https://instagram.fhfa1-1.fna.fbcdn.net/o1/v/t2/f2/m367/AQPVybTt9oJVaOCuFcRWqDkok-RKniMt0dqH1txyMOLUmT9t2f5BIEmnCZ0x9hrKUphkEfv7SvK8v3NC4YAfSw9N0pit3m2yOZbxnQObtMnRVw.mp4?_nc_cat=104&amp;_nc_oc=AdoY5DWZYMJxJZqDfyCfmGFd5yw2AR9PQ8xgEgXxQnZ5JvI6Dm4TWqYeVVrB40xRHFg&amp;_nc_sid=9ca052&amp;_nc_ht=instagram.fhfa1-1.fna.fbcdn.net&amp;_nc_ohc=Oz5IBWHG52wQ7kNvwEYoO-E&amp;efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjkzNjYxOTc0MzM5MjQ1OSwiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTkwMjc0NDU0NDA3MzI1NiwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozOCwiYml0cmF0ZSI6MTQ2MTE2NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&amp;ccb=17-1&amp;_nc_gid=hb7NM2BIuAjMeXO7I9ttag&amp;_nc_map=urlgen_bucketless&amp;_nc_zt=28&amp;_nc_enc=Uzj37sNzNoQvH6jJnWk7v_OmIFoKVqPC8ZgqI4Z8uPF5ci5gRAr3QUpRzz8ODTbu8BLIFUXL92TeMh5N2Qb5g86D2C1L_CVg8hFcWze930aYNf0dKB22gXR0oQ4&amp;oh=00_AQW3XmBd7eg6fAwxhzpSvDqUICenImtv-6GH5FhtLOJIQg&amp;oe=6B21ECA8"></video>
       <button type="button" class="hit" aria-label="Play or pause"></button>
@@ -68,14 +70,14 @@
     <div class="repos"><a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/claude-real-video</a></div>
   </div>
 <!--XCARDS-->
-  <div class="card">
+  <div class="card" data-added="2026-12-11T17:40:01Z">
     <div class="stage port">
       <video class="player" controls playsinline preload="metadata" poster="thumbs/x-2128327412958273636.jpg" data-local="videos/x-2128327412958273636.mp4" data-remote="https://video.twimg.com/amplify_video/2126921993773846528/vid/avc1/720x900/YCGGETF32axHYRVB.mp4?tag=29"></video>
       <button type="button" class="hit" aria-label="Play or pause"></button>
     </div>
     <h2>15 open-source repos for AI animation</h2>
     <p class="brief">A silent 35-second tour of 15 GitHub repos for making animation with Claude: sketching, design polish, motion, 3D, image tools, and video written as code. The clip ends on a numbered list and says all 15 links are in the post.</p>
-    <a class="src" href="https://x.com/aikangarooking/status/2128327412958273636" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+    <a class="src" href="https://x.com/aikangarooking/status/2128327412958273636" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
     <hr>
     <div class="rlabel">GitHub repos</div>
     <div class="repos">
@@ -97,14 +99,14 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-added="2026-12-11T17:40:30Z">
     <div class="stage land">
       <video class="player" controls playsinline preload="metadata" poster="thumbs/x-2126356476700610837.jpg" data-local="videos/x-2126356476700610837.mp4" data-remote="https://video.twimg.com/ext_tw_video/2126356464486752256/pu/vid/avc1/960x720/MTj1XmdBNUX7nCHT.mp4?tag=12"></video>
       <button type="button" class="hit" aria-label="Play or pause"></button>
     </div>
     <h2>Animation repos for AI coding agents</h2>
     <p class="brief">The post lists 18 open-source animation and motion libraries for AI coding agents. The 18-second clip shows interface motion: a heart-rate card, a grocery list, and a contributions panel. No narration.</p>
-    <a class="src" href="https://x.com/WasimShips/status/2126356476700610837" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+    <a class="src" href="https://x.com/WasimShips/status/2126356476700610837" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
     <hr>
     <div class="rlabel">GitHub repos</div>
     <div class="repos">
@@ -129,14 +131,14 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-added="2026-12-11T17:40:54Z">
     <div class="stage land">
       <video class="player" controls playsinline preload="metadata" poster="thumbs/x-2126107363191234774.jpg" data-local="videos/x-2126107363191234774.mp4" data-remote="https://video.twimg.com/amplify_video/2126106860717821952/vid/avc1/1280x720/VTLWdRuJFY0I9nHl.mp4?tag=29"></video>
       <button type="button" class="hit" aria-label="Play or pause"></button>
     </div>
     <h2>Same scene, four ways to make it with Claude</h2>
     <p class="brief">One landscape is shown four ways, left to right: Python, Motion Canvas, Three.js, and Blender. The post says Motion Canvas suits explainers, Remotion suits batched React videos, Three.js suits interactive 3D, and Blender suits film lighting but takes the longest to render. The post does not paste repo URLs. The links below are the official repos for the tools it names.</p>
-    <a class="src" href="https://x.com/aura_uniiiii/status/2126107363191234774" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></a>
+    <a class="src" href="https://x.com/aura_uniiiii/status/2126107363191234774" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
     <hr>
     <div class="rlabel">GitHub repos</div>
     <div class="repos">
@@ -149,6 +151,13 @@
 </div>
 <aside class="rail">
   <h2>All repos</h2>
+  <label class="sortby">Sort by
+    <select id="repo-sort" aria-label="Sort repos by">
+      <option value="videos">Related videos</option>
+      <option value="stars">Stars</option>
+    </select>
+  </label>
+  <div class="rail-list">
   <a href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">HUANGCHIHHUNGLeo/<wbr>claude-real-video</a>
   <a href="https://github.com/excalidraw/excalidraw">excalidraw/<wbr>excalidraw</a>
   <a href="https://github.com/Nutlope/hallmark">Nutlope/<wbr>hallmark</a>
@@ -181,9 +190,20 @@
   <a href="https://github.com/godotengine/godot">godotengine/<wbr>godot</a>
   <a href="https://github.com/BabylonJS/Babylon.js">BabylonJS/<wbr>Babylon.js</a>
   <a href="https://github.com/drawcall/Proton">drawcall/<wbr>Proton</a>
+  </div>
 </aside>
 </div>
 <script>
+(function () {
+  var grid = document.querySelector('.grid');
+  var cards = Array.prototype.filter.call(grid.children, function (el) {
+    return el.classList && el.classList.contains('card');
+  });
+  cards.sort(function (a, b) {
+    return (b.getAttribute('data-added') || '').localeCompare(a.getAttribute('data-added') || '');
+  });
+  cards.forEach(function (card) { grid.appendChild(card); });
+})();
 document.querySelectorAll('.stage').forEach(function (stage) {
   var video = stage.querySelector('video');
   var here = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
@@ -217,8 +237,9 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     row.appendChild(a);
     var meta = document.createElement('span');
     meta.className = 'meta';
+    var inRail = !!(a.closest && a.closest('.rail'));
     var n = counts[repo] || 0;
-    if (n) {
+    if (inRail && n) {
       var count = document.createElement('span');
       count.className = 'count';
       count.textContent = n + (n === 1 ? ' video' : ' videos');
@@ -230,6 +251,58 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     meta.appendChild(star);
     row.appendChild(meta);
     if (wanted.indexOf(repo) < 0) wanted.push(repo);
+  });
+  var sortKey = 'gallery-repo-sort';
+  var sortSelect = document.getElementById('repo-sort');
+  var savedSort = '';
+  try { savedSort = localStorage.getItem(sortKey) || ''; } catch (e) { savedSort = ''; }
+  if (savedSort === 'stars' || savedSort === 'videos') sortSelect.value = savedSort;
+  function videoCount(row) {
+    var c = row.querySelector('.count');
+    var n = c ? parseInt(c.textContent, 10) : 0;
+    return isNaN(n) ? 0 : n;
+  }
+  function starCount(row) {
+    var el = row.querySelector('.stars');
+    var repo = el ? el.getAttribute('data-repo') : '';
+    var hit = saved[repo];
+    return hit && typeof hit.n === 'number' ? hit.n : -1;
+  }
+  function byName(a, b) {
+    var an = (a.querySelector('a').textContent || '').toLowerCase();
+    var bn = (b.querySelector('a').textContent || '').toLowerCase();
+    return an < bn ? -1 : an > bn ? 1 : 0;
+  }
+  function sortCards() {
+    document.querySelectorAll('.card .repos').forEach(function (box) {
+      var rows = Array.prototype.slice.call(box.querySelectorAll('.repo-row'));
+      rows.sort(function (a, b) {
+        var as = starCount(a), bs = starCount(b);
+        if (bs !== as) return bs - as;
+        return byName(a, b);
+      });
+      rows.forEach(function (row) { box.appendChild(row); });
+    });
+  }
+  function sortRail() {
+    var list = document.querySelector('.rail-list');
+    var mode = sortSelect.value === 'stars' ? 'stars' : 'videos';
+    var rows = Array.prototype.slice.call(list.querySelectorAll('.repo-row'));
+    rows.sort(function (a, b) {
+      if (mode === 'stars') {
+        var as = starCount(a), bs = starCount(b);
+        if (bs !== as) return bs - as;
+      } else {
+        var av = videoCount(a), bv = videoCount(b);
+        if (bv !== av) return bv - av;
+      }
+      return byName(a, b);
+    });
+    rows.forEach(function (row) { list.appendChild(row); });
+  }
+  sortSelect.addEventListener('change', function () {
+    try { localStorage.setItem(sortKey, sortSelect.value); } catch (e) {}
+    sortRail();
   });
   var key = 'gallery-stars-v1';
   var saved = {};
@@ -244,6 +317,8 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     });
   }
   paint(saved);
+  sortCards();
+  sortRail();
   var fresh = wanted.filter(function (repo) {
     var hit = saved[repo.toLowerCase()];
     return !hit || Date.now() - hit.t > 15 * 60 * 1000;
@@ -253,6 +328,8 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     if (i >= fresh.length) {
       try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
       paint(saved);
+      sortCards();
+      sortRail();
       return;
     }
     var batch = fresh.slice(i, i + 6);
@@ -265,7 +342,7 @@ document.querySelectorAll('.stage').forEach(function (stage) {
           saved[repo.toLowerCase()] = { n: data.stargazers_count, t: Date.now() };
         }
       }).catch(function () {});
-    })).then(next);
+    })).then(function () { paint(saved); sortCards(); sortRail(); next(); });
   }
   if (fresh.length) next();
 })();
