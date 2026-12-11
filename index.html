@@ -35,7 +35,8 @@
   .card h2{font-size:16px;margin:0}
   .brief{font-size:14px;line-height:1.5;margin:0}
   .repos a{color:#0b5cd5;word-break:break-all;padding:0;text-decoration:none}
-  .repos .repo-row{padding:4px 0}
+  .repos .repo-row{padding:4px 6px;margin:0 -6px;border-radius:4px}
+  .repos .repo-row.on{background:#f2f2f2}
   .stage.land{aspect-ratio:16/9}
   .stage.port{aspect-ratio:4/5}
   .src{display:inline-flex;width:22px;height:22px;color:#111;line-height:0}
@@ -368,12 +369,12 @@ document.querySelectorAll('.stage').forEach(function (stage) {
       card.hidden = !match;
       card.classList.toggle('is-hidden', !match);
     });
-    document.querySelectorAll('.rail-list .repo-row').forEach(function (row) {
+    document.querySelectorAll('.repo-row').forEach(function (row) {
       var el = row.querySelector('.stars');
       var repo = el ? el.getAttribute('data-repo') : '';
       var on = !!picked[repo];
       row.classList.toggle('on', on);
-      row.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if (row.closest && row.closest('.rail-list')) row.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     if (clearBtn) clearBtn.hidden = !repos.length;
   }
