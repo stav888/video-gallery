@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>גלריית סרטונים</title>
+<title>Video Gallery</title>
 <style>
   body{margin:0;background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif}
   h1{text-align:center;font-size:24px;margin:24px 0}
   .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:0 24px 40px;max-width:1400px;margin:0 auto}
   @media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.grid{grid-template-columns:1fr}}
-  .card{border:1px solid #ddd;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:10px;text-align:right}
+  .card{border:1px solid #ddd;border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:10px;text-align:left}
   .card h2{font-size:16px;margin:0}
   .brief{font-size:14px;line-height:1.5;margin:0}
-  .repos{margin:0;padding:0 18px 0 0;font-size:13px}
+  .repos{margin:0;padding:0 0 0 18px;font-size:13px}
   .repos a,.src{color:#0b5cd5;word-break:break-all}
   .thumb{display:block;margin-top:auto}
   .thumb img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:6px;background:#eee;display:block}
@@ -21,19 +21,19 @@
 </style>
 </head>
 <body>
-<h1>גלריית סרטונים</h1>
+<h1>Video Gallery</h1>
 <div class="grid" id="grid"></div>
 <script>
 fetch('videos.json').then(r=>r.json()).then(list=>{
   const g=document.getElementById('grid');
-  if(!list.length){g.outerHTML='<div class="empty">עדיין אין סרטונים</div>';return}
+  if(!list.length){g.outerHTML='<div class="empty">No videos yet</div>';return}
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   g.innerHTML=list.map(v=>`
     <div class="card">
       <h2>${esc(v.title)}</h2>
       <p class="brief">${esc(v.brief)}</p>
       ${v.repos&&v.repos.length?'<ul class="repos">'+v.repos.map(r=>`<li><a href="${esc(r)}" target="_blank" rel="noopener">${esc(r.replace('https://github.com/',''))}</a></li>`).join('')+'</ul>':''}
-      <a class="src" href="${esc(v.url)}" target="_blank" rel="noopener">לסרטון המקורי</a>
+      <a class="src" href="${esc(v.url)}" target="_blank" rel="noopener">View original post</a>
       <a class="thumb" href="${esc(v.url)}" target="_blank" rel="noopener"><img src="${esc(v.thumb)}" alt=""></a>
     </div>`).join('');
 });
