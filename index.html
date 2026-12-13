@@ -53,6 +53,13 @@
   .tip[hidden]{display:none}
   .tip p{margin:0}
   .tip .can{margin-top:4px;color:#555;font-size:12px}
+  @media(min-width:901px){
+    body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+    h1{flex:none}
+    .layout{flex:1;min-height:0;align-items:stretch;padding-bottom:0}
+    .grid{overflow-y:auto;overscroll-behavior:contain;align-content:start;padding-bottom:32px}
+    .rail{position:static;overflow-y:auto;overscroll-behavior:contain;padding:0 8px 32px 16px}
+  }
 </style>
 </head>
 <body>
@@ -1173,7 +1180,10 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     if (row) show(row); else hide();
   });
   document.addEventListener('mouseleave', hide);
-  window.addEventListener('scroll', hide, { passive: true });
+  window.addEventListener('scroll', hide, { passive: true, capture: true });
+  document.querySelector('.rail').addEventListener('click', function (ev) {
+    if (ev.target.closest('.repo-row') && !ev.target.closest('a')) document.querySelector('.grid').scrollTop = 0;
+  });
 })();
 </script>
 </body>
