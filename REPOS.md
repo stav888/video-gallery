@@ -130,6 +130,16 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: slash commands for spec, plan, build, test, review; quality gates; works across coding agents
 - Videos: [1](https://www.tiktok.com/@cindiezhu/video/7714984510345022721)
 
+### [affaan-m/ECC](https://github.com/affaan-m/ECC)
+- Use: A large add-on pack of skills, memory and safety checks for coding agents (formerly everything-claude-code).
+- Can: guided install or plugin; includes a Manim video skill; Claude Code, Codex, Cursor and more
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
+
+### [AgriciDaniel/claude-gif](https://github.com/AgriciDaniel/claude-gif)
+- Use: A Claude Code skill that creates and optimizes animated GIFs.
+- Can: six pipelines: Remotion, Veo, SVG, FFmpeg, image sequences, AI frames; palette optimization and loops; platform sizing
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
+
 ### [AirsupHQ/factory-skill](https://github.com/AirsupHQ/factory-skill)
 - Use: Turns a one-line description into a live 3D factory simulation.
 - Can: real discrete event simulation; tilt-shift miniature look; single HTML file; no API keys
@@ -144,6 +154,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Anthropic's own plugins and plugin marketplace for Claude Code.
 - Can: official Claude plugins; marketplace for Claude Code
 - Videos: [1](https://www.tiktok.com/@cindiezhu/video/7714984510345022721), [2](https://www.tiktok.com/@viralex.aii/video/7711027016916569376)
+
+### [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills)
+- Use: Skills that make Claude Code produce launch-style motion graphics where every frame is code.
+- Can: launch videos, animated charts, reels; renders MP4; no After Effects or video generator
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
 
 ### [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills)
 - Use: Design skills for AI coding tools: landing pages and Figma work.
@@ -185,6 +200,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: from live site, video, GIF or Lottie; compares frames until it matches
 - Videos: [1](https://www.tiktok.com/@github.signals/video/7703432270207520052)
 
+### [notedit/happy-skills](https://github.com/notedit/happy-skills)
+- Use: A collection of agent skills for development work and media, mostly documented in Chinese.
+- Can: issue to pull request; feature design and build; GSAP with Remotion animation skill
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
+
 ### [Nutlope/hallmark](https://github.com/Nutlope/hallmark)
 - Use: A design skill that stops AI-built pages from looking AI-built.
 - Can: 50 themes; redesign and audit; checks the result in a real browser
@@ -193,7 +213,12 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [remotion-dev/skills](https://github.com/remotion-dev/skills)
 - Use: Official skills that teach agents to work well in Remotion projects.
 - Can: best practices for Claude Code, Codex, Cursor and others
-- Videos: [1](https://x.com/WasimShips/status/2126356476700610837)
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/), [2](https://x.com/WasimShips/status/2126356476700610837)
+
+### [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing)
+- Use: Claude Code skills for marketing teams.
+- Can: 57 skills; ads, SEO, e-commerce and analytics audits; includes a Remotion video skill
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
 
 ### [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
 - Use: A skill that explains an idea as a detailed, working isometric object.
@@ -391,6 +416,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
 
 ## Prompts and references
+
+### [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills)
+- Use: A curated list of Claude skills, resources and tools for many tasks.
+- Can: 1000+ skills and plugins listed; includes a Slack GIF creator; app connections through Composio
+- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
 
 ### [Li-Evan/awesome-opus-5.5-video-prompts](https://github.com/Li-Evan/awesome-opus-5.5-video-prompts)
 - Use: A collection of real prompts people used to make videos with Claude Opus 5.5.

@@ -35,6 +35,40 @@
   ]
  },
  {
+  "repo": "affaan-m/ECC",
+  "category": "Agent skills",
+  "use": "A large add-on pack of skills, memory and safety checks for coding agents (formerly everything-claude-code).",
+  "can": [
+   "guided install or plugin",
+   "includes a Manim video skill",
+   "Claude Code, Codex, Cursor and more"
+  ],
+  "url": "https://github.com/affaan-m/ECC",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
+   }
+  ]
+ },
+ {
+  "repo": "AgriciDaniel/claude-gif",
+  "category": "Agent skills",
+  "use": "A Claude Code skill that creates and optimizes animated GIFs.",
+  "can": [
+   "six pipelines: Remotion, Veo, SVG, FFmpeg, image sequences, AI frames",
+   "palette optimization and loops",
+   "platform sizing"
+  ],
+  "url": "https://github.com/AgriciDaniel/claude-gif",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
+   }
+  ]
+ },
+ {
   "repo": "ahujasid/mcp-for-blender",
   "category": "3D and games",
   "use": "Lets an AI model control Blender and build 3D scenes from prompts.",
@@ -270,6 +304,23 @@
   ]
  },
  {
+  "repo": "charlie947/motion-graphics-skills",
+  "category": "Agent skills",
+  "use": "Skills that make Claude Code produce launch-style motion graphics where every frame is code.",
+  "can": [
+   "launch videos, animated charts, reels",
+   "renders MP4",
+   "no After Effects or video generator"
+  ],
+  "url": "https://github.com/charlie947/motion-graphics-skills",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
+   }
+  ]
+ },
+ {
   "repo": "cheaper-inference/OmniRoute",
   "category": "AI tools and models",
   "use": "One API that routes requests to many AI providers, including free tiers.",
@@ -319,6 +370,23 @@
    {
     "title": "15 open-source repos for AI animation",
     "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "ComposioHQ/awesome-claude-skills",
+  "category": "Prompts and references",
+  "use": "A curated list of Claude skills, resources and tools for many tasks.",
+  "can": [
+   "1000+ skills and plugins listed",
+   "includes a Slack GIF creator",
+   "app connections through Composio"
+  ],
+  "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
    }
   ]
  },
@@ -1339,6 +1407,23 @@
   ]
  },
  {
+  "repo": "notedit/happy-skills",
+  "category": "Agent skills",
+  "use": "A collection of agent skills for development work and media, mostly documented in Chinese.",
+  "can": [
+   "issue to pull request",
+   "feature design and build",
+   "GSAP with Remotion animation skill"
+  ],
+  "url": "https://github.com/notedit/happy-skills",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
+   }
+  ]
+ },
+ {
   "repo": "Nutlope/hallmark",
   "category": "Agent skills",
   "use": "A design skill that stops AI-built pages from looking AI-built.",
@@ -1434,6 +1519,10 @@
   "url": "https://github.com/remotion-dev/skills",
   "videos": [
    {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
+   },
+   {
     "title": "Animation repos for AI coding agents",
     "url": "https://x.com/WasimShips/status/2126356476700610837"
    }
@@ -1485,6 +1574,23 @@
    {
     "title": "Claude Code builds a rigged 3D samurai",
     "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "thatrebeccarae/claude-marketing",
+  "category": "Agent skills",
+  "use": "Claude Code skills for marketing teams.",
+  "can": [
+   "57 skills",
+   "ads, SEO, e-commerce and analytics audits",
+   "includes a Remotion video skill"
+  ],
+  "url": "https://github.com/thatrebeccarae/claude-marketing",
+  "videos": [
+   {
+    "title": "Seven Claude skills for animation",
+    "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
    }
   ]
  },
