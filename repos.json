@@ -298,6 +298,23 @@
   ]
  },
  {
+  "repo": "bangtutorial/bang-motion",
+  "category": "Animation and graphics",
+  "use": "Agent skill for browser motion graphics: openers, promos and kinetic typography in one HTML file.",
+  "can": [
+   "plays in a browser, optional MP4 export",
+   "style brief based on your brand",
+   "MIT license"
+  ],
+  "url": "https://github.com/bangtutorial/bang-motion",
+  "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   }
+  ]
+ },
+ {
   "repo": "blender/blender",
   "category": "3D and games",
   "use": "The free, complete 3D creation program (official mirror).",
@@ -920,6 +937,10 @@
   "url": "https://github.com/heygen-com/hyperframes",
   "videos": [
    {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   },
+   {
     "title": "Four free repos that turn Claude Code into a video editor",
     "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
    },
@@ -1025,6 +1046,10 @@
   ],
   "url": "https://github.com/kajisho5/ffmpeg-skill",
   "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   },
    {
     "title": "Edit a video by talking to Claude",
     "url": "https://www.tiktok.com/@nicksrv.clips/video/7703627724249697558"
@@ -1433,6 +1458,23 @@
   ]
  },
  {
+  "repo": "mromidev/claude-animated-shorts",
+  "category": "Video creation",
+  "use": "Skill that makes vertical animated story shorts: 2D characters in a 3D world.",
+  "can": [
+   "three.js and Remotion",
+   "55 to 70 second videos",
+   "MIT code"
+  ],
+  "url": "https://github.com/mromidev/claude-animated-shorts",
+  "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   }
+  ]
+ },
+ {
   "repo": "nateherkai/herk-edit-kit",
   "category": "Video creation",
   "use": "A kit for editing videos and Shorts with Codex or Claude Code.",
@@ -1444,6 +1486,10 @@
   ],
   "url": "https://github.com/nateherkai/herk-edit-kit",
   "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   },
    {
     "title": "Four free repos that turn Claude Code into a video editor",
     "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
@@ -1576,6 +1622,10 @@
   "url": "https://github.com/OpenMontageInc/OpenMontage",
   "videos": [
    {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   },
+   {
     "title": "Four free repos that turn Claude Code into a video editor",
     "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
    }
@@ -1645,6 +1695,10 @@
   ],
   "url": "https://github.com/remotion-dev/skills",
   "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   },
    {
     "title": "Seven Claude skills for animation",
     "url": "https://www.instagram.com/p/Dg0NxX9kSWk/"
@@ -1861,6 +1915,23 @@
   ]
  },
  {
+  "repo": "Vincentwei1021/anything2explainer",
+  "category": "Video creation",
+  "use": "Turns a topic or document into a narrated motion-graphics explainer video.",
+  "can": [
+   "voiceover, subtitles, chapters",
+   "Chinese or English",
+   "noncommercial license; commercial use needs permission"
+  ],
+  "url": "https://github.com/Vincentwei1021/anything2explainer",
+  "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   }
+  ]
+ },
+ {
   "repo": "Vincentwei1021/mg-styles-15",
   "category": "Prompts and references",
   "use": "15 motion design styles with films, prompts and full source.",
@@ -1874,6 +1945,40 @@
    {
     "title": "15 open-source repos for AI animation",
     "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "Vincentwei1021/video-shotcraft",
+  "category": "Video creation",
+  "use": "Skill that builds cinematic, editable product promo videos with Remotion from your own screenshots and text.",
+  "can": [
+   "shot recipe library and previews",
+   "beat sync and sound design",
+   "Apache 2.0 license"
+  ],
+  "url": "https://github.com/Vincentwei1021/video-shotcraft",
+  "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
+   }
+  ]
+ },
+ {
+  "repo": "Vincentwei1021/video-talkcraft",
+  "category": "Video creation",
+  "use": "Skill that turns a script and a finished voiceover into a synced motion-design explainer.",
+  "can": [
+   "word-level voice sync",
+   "motion recipe cards",
+   "noncommercial license; commercial use needs permission"
+  ],
+  "url": "https://github.com/Vincentwei1021/video-talkcraft",
+  "videos": [
+   {
+    "title": "Top ten video-making skills for Claude",
+    "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
    }
   ]
  },

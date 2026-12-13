@@ -268,7 +268,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [remotion-dev/skills](https://github.com/remotion-dev/skills)
 - Use: Official skills that teach agents to work well in Remotion projects.
 - Can: best practices for Claude Code, Codex, Cursor and others
-- Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/), [2](https://x.com/WasimShips/status/2126356476700610837)
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.instagram.com/p/Dg0NxX9kSWk/), [3](https://x.com/WasimShips/status/2126356476700610837)
 
 ### [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing)
 - Use: Claude Code skills for marketing teams.
@@ -301,6 +301,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Makes hand-drawn style art and films written entirely as code.
 - Can: 32 styles; illustrations, explainers, launch films; code-made sound; same output every render
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
+
+### [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion)
+- Use: Agent skill for browser motion graphics: openers, promos and kinetic typography in one HTML file.
+- Can: plays in a browser, optional MP4 export; style brief based on your brand; MIT license
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
 
 ### [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS)
 - Use: A simple JavaScript library for tweening values and CSS.
@@ -463,7 +468,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)
 - Use: Gives a coding agent a local video editor built on FFmpeg.
 - Can: cut, captions, reframe, loudness, platform exports; MCP server; no cloud
-- Videos: [1](https://www.tiktok.com/@nicksrv.clips/video/7703627724249697558)
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@nicksrv.clips/video/7703627724249697558)
 
 ### [mattdesl/gifenc](https://github.com/mattdesl/gifenc)
 - Use: A fast JavaScript GIF encoder.
@@ -553,7 +558,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)
 - Use: Makes videos by writing HTML, built for AI agents.
 - Can: HTML, CSS, JS to MP4; deterministic render; edit your footage; local CLI and Studio
-- Videos: [1](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863), [2](https://x.com/aikangarooking/status/2128327412958273636)
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863), [3](https://x.com/aikangarooking/status/2128327412958273636)
 
 ### [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 - Use: Turns a script into an animated stickman video.
@@ -570,15 +575,20 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: script, voice, licensed photos, camera moves, captions; no generated video
 - Videos: [1](https://www.tiktok.com/@the.igniting.studio/video/7708911814284676374)
 
+### [mromidev/claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts)
+- Use: Skill that makes vertical animated story shorts: 2D characters in a 3D world.
+- Can: three.js and Remotion; 55 to 70 second videos; MIT code
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
+
 ### [nateherkai/herk-edit-kit](https://github.com/nateherkai/herk-edit-kit)
 - Use: A kit for editing videos and Shorts with Codex or Claude Code.
 - Can: transcript-driven cuts; captions; 400+ motion graphic cards; HyperFrames and GSAP
-- Videos: [1](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863)
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863)
 
 ### [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 - Use: Turns a coding agent into a full video production studio.
 - Can: research, script, assets, editing, composition; 12 pipelines
-- Videos: [1](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863)
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863)
 
 ### [remotion-dev/remotion](https://github.com/remotion-dev/remotion)
 - Use: Makes videos programmatically with React.
@@ -589,3 +599,18 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Research code where an agent plans a video in code, then renders the final footage.
 - Can: motion and camera control; proxy then render; self-verification
 - Videos: [1](https://www.tiktok.com/@github.signals/video/7718108661339507986)
+
+### [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer)
+- Use: Turns a topic or document into a narrated motion-graphics explainer video.
+- Can: voiceover, subtitles, chapters; Chinese or English; noncommercial license; commercial use needs permission
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
+
+### [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+- Use: Skill that builds cinematic, editable product promo videos with Remotion from your own screenshots and text.
+- Can: shot recipe library and previews; beat sync and sound design; Apache 2.0 license
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
+
+### [Vincentwei1021/video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft)
+- Use: Skill that turns a script and a finished voiceover into a synced motion-design explainer.
+- Can: word-level voice sync; motion recipe cards; noncommercial license; commercial use needs permission
+- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
