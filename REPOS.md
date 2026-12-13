@@ -190,10 +190,20 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: official Claude plugins; marketplace for Claude Code
 - Videos: [1](https://www.tiktok.com/@cindiezhu/video/7714984510345022721), [2](https://www.tiktok.com/@viralex.aii/video/7711027016916569376)
 
+### [AThevon/genjutsu](https://github.com/AThevon/genjutsu)
+- Use: Creative coding skills that animate an interface, give a product its look or build a whole site.
+- Can: proposes a plan before writing code; web, Android and Apple; Claude Code, Codex, Cursor and more
+- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
+
 ### [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills)
 - Use: Skills that make Claude Code produce launch-style motion graphics where every frame is code.
 - Can: launch videos, animated charts, reels; renders MP4; no After Effects or video generator
 - Videos: [1](https://www.instagram.com/p/Dg0NxX9kSWk/)
+
+### [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills)
+- Use: Skill files that give Claude Code current knowledge of three.js for 3D scenes.
+- Can: scenes, lighting, materials, animation; targets recent three.js releases; MIT license
+- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
 
 ### [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills)
 - Use: Design skills for AI coding tools: landing pages and Figma work.
@@ -215,10 +225,20 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: frontend design; deep research; parallax and demo effects
 - Videos: [1](https://www.tiktok.com/@nsaraevhq/video/7718352776631438614)
 
+### [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
+- Use: GSAP's official skills that teach coding agents to use its animation library correctly.
+- Can: timelines and ScrollTrigger; React, Vue, Svelte or plain JavaScript; MIT license
+- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
+
 ### [heydamir/unslop](https://github.com/heydamir/unslop)
 - Use: A skill that redesigns AI-looking interfaces so they look intentional.
 - Can: finds generic patterns; sets a design direction; fixes screens pass by pass
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
+
+### [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill)
+- Use: Motion design principles for AI agents: timing, easing and choreography.
+- Can: works with CSS, Framer Motion and more; Disney animation principles for interfaces; MIT license
+- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
 
 ### [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill)
 - Use: A skill that makes Claude build cinematic landing pages from finished designs.
@@ -264,6 +284,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: A skill for building games, pages and animations in a pop-up papercraft style.
 - Can: three.js method; paper lighting and sounds
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
+
+### [zanwei/design-dna](https://github.com/zanwei/design-dna)
+- Use: Extracts the look of a reference screen into a structured file, then builds a matching interface.
+- Can: from screenshots or URLs; colors, type, layout, effects; MIT license
+- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
 
 ## Animation and graphics
 

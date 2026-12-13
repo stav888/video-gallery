@@ -263,6 +263,23 @@
   ]
  },
  {
+  "repo": "AThevon/genjutsu",
+  "category": "Agent skills",
+  "use": "Creative coding skills that animate an interface, give a product its look or build a whole site.",
+  "can": [
+   "proposes a plan before writing code",
+   "web, Android and Apple",
+   "Claude Code, Codex, Cursor and more"
+  ],
+  "url": "https://github.com/AThevon/genjutsu",
+  "videos": [
+   {
+    "title": "Five Claude Code skills for animation",
+    "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
+   }
+  ]
+ },
+ {
   "repo": "BabylonJS/Babylon.js",
   "category": "3D and games",
   "use": "A full 3D game and rendering engine in JavaScript.",
@@ -352,6 +369,23 @@
    {
     "title": "Anatomy videos with Claude, Krita, and PixiJS",
     "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   }
+  ]
+ },
+ {
+  "repo": "CloudAI-X/threejs-skills",
+  "category": "Agent skills",
+  "use": "Skill files that give Claude Code current knowledge of three.js for 3D scenes.",
+  "can": [
+   "scenes, lighting, materials, animation",
+   "targets recent three.js releases",
+   "MIT license"
+  ],
+  "url": "https://github.com/CloudAI-X/threejs-skills",
+  "videos": [
+   {
+    "title": "Five Claude Code skills for animation",
+    "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
    }
   ]
  },
@@ -823,6 +857,23 @@
   ]
  },
  {
+  "repo": "greensock/gsap-skills",
+  "category": "Agent skills",
+  "use": "GSAP's official skills that teach coding agents to use its animation library correctly.",
+  "can": [
+   "timelines and ScrollTrigger",
+   "React, Vue, Svelte or plain JavaScript",
+   "MIT license"
+  ],
+  "url": "https://github.com/greensock/gsap-skills",
+  "videos": [
+   {
+    "title": "Five Claude Code skills for animation",
+    "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
+   }
+  ]
+ },
+ {
   "repo": "h4ckf0r0day/obscura",
   "category": "Developer tools",
   "use": "A lightweight headless browser for AI agents and web scraping.",
@@ -1134,6 +1185,23 @@
    {
     "title": "A webcam avatar in a few lines of code",
     "url": "https://www.tiktok.com/@github.signals/video/7704890735065042184"
+   }
+  ]
+ },
+ {
+  "repo": "LottieFiles/motion-design-skill",
+  "category": "Agent skills",
+  "use": "Motion design principles for AI agents: timing, easing and choreography.",
+  "can": [
+   "works with CSS, Framer Motion and more",
+   "Disney animation principles for interfaces",
+   "MIT license"
+  ],
+  "url": "https://github.com/LottieFiles/motion-design-skill",
+  "videos": [
+   {
+    "title": "Five Claude Code skills for animation",
+    "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
    }
   ]
  },
@@ -1907,6 +1975,23 @@
    {
     "title": "15 open-source repos for AI animation",
     "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "zanwei/design-dna",
+  "category": "Agent skills",
+  "use": "Extracts the look of a reference screen into a structured file, then builds a matching interface.",
+  "can": [
+   "from screenshots or URLs",
+   "colors, type, layout, effects",
+   "MIT license"
+  ],
+  "url": "https://github.com/zanwei/design-dna",
+  "videos": [
+   {
+    "title": "Five Claude Code skills for animation",
+    "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
    }
   ]
  }

@@ -68,6 +68,25 @@
 <h1>Video Gallery</h1>
 <div class="layout">
 <div class="grid">
+  <div class="card" data-added="2026-12-13T13:30:00Z">
+    <div class="stage port">
+      <video class="player" referrerpolicy="no-referrer" controls playsinline preload="metadata" poster="thumbs/tt-7713623788801379597-1.jpg" data-local="thumbs/tt-7713623788801379597-1.jpg|thumbs/tt-7713623788801379597-2.jpg|thumbs/tt-7713623788801379597-3.jpg|thumbs/tt-7713623788801379597-4.jpg|thumbs/tt-7713623788801379597-5.jpg|thumbs/tt-7713623788801379597-6.jpg" data-remote="thumbs/tt-7713623788801379597-1.jpg|thumbs/tt-7713623788801379597-2.jpg|thumbs/tt-7713623788801379597-3.jpg|thumbs/tt-7713623788801379597-4.jpg|thumbs/tt-7713623788801379597-5.jpg|thumbs/tt-7713623788801379597-6.jpg"></video>
+      <button type="button" class="hit" aria-label="Play or pause"></button>
+    </div>
+    <h2>Five Claude Code skills for animation</h2>
+    <p class="brief">A slide post by PromptiFex naming five free Claude Code skills (add-on instructions) for animation: Three.js for 3D scenes, GSAP for smooth motion, Design DNA for copying a screen's style, a Motion Design skill from LottieFiles and Genjutsu for polished layouts. Click to start; each slide stays six seconds, and a click pauses.</p>
+    <a class="src" href="https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.4 3c.4 2.5 1.9 4.3 4.3 4.7v2.5a6.8 6.8 0 0 1-4.2-1.4v6.5a5.5 5.5 0 1 1-5.5-5.5c.3 0 .6 0 .9.1v2.6a2.9 2.9 0 1 0 2 2.8V3h2.5z"/></svg></a>
+    <hr>
+    <div class="rlabel">GitHub repos</div>
+    <div class="repos">
+      <a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X/threejs-skills</a>
+      <a href="https://github.com/greensock/gsap-skills">greensock/gsap-skills</a>
+      <a href="https://github.com/zanwei/design-dna">zanwei/design-dna</a>
+      <a href="https://github.com/LottieFiles/motion-design-skill">LottieFiles/motion-design-skill</a>
+      <a href="https://github.com/AThevon/genjutsu">AThevon/genjutsu</a>
+    </div>
+  </div>
+
   <div class="card" data-added="2026-12-13T13:00:00Z">
     <div class="stage">
       <video class="player" referrerpolicy="no-referrer" controls playsinline preload="metadata" poster="thumbs/tt-7718579880752958759.jpg" data-local="videos/tt-7718579880752958759.mp4" data-remote="https://v16-webapp-prime.tiktok.com/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oQfzeJGOYz4G0LDxW2OH8AMgggn7DPyRGeZ8IE/?a=1988&amp;bti=ODszNWYuMDE6&amp;&amp;bt=434&amp;ft=-Csk_mcRPD12NIRukY-UxSL2SY6e3wv25ycAp&amp;mime_type=video_mp4&amp;rc=M2VlZDkzaDZkZmRlNjhkZkBpMzZrcnA5cjN4ZjQzZjM2NUAwNjIuNC0uNl4xMV5hLi9eYSNnL3NiMmRzY2JhLS1kLTNzcw%3D%3D&amp;expire=1797337926&amp;l=2026121320313342CDE7161B366ACB1B80&amp;ply_type=2&amp;policy=2&amp;signature=c2e26a8b26ecf274accaf87b28fdbac3&amp;tk=tt_chain_token&amp;btag=e00088000"></video>
@@ -957,6 +976,11 @@
   <a href="https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0">Tencent-Hunyuan/<wbr>HunyuanWorld-1.0</a>
   <a href="https://github.com/lightningpixel/modly">lightningpixel/<wbr>modly</a>
   <a href="https://github.com/Panniantong/Agent-Reach">Panniantong/<wbr>Agent-Reach</a>
+  <a href="https://github.com/CloudAI-X/threejs-skills">CloudAI-X/<wbr>threejs-skills</a>
+  <a href="https://github.com/greensock/gsap-skills">greensock/<wbr>gsap-skills</a>
+  <a href="https://github.com/zanwei/design-dna">zanwei/<wbr>design-dna</a>
+  <a href="https://github.com/LottieFiles/motion-design-skill">LottieFiles/<wbr>motion-design-skill</a>
+  <a href="https://github.com/AThevon/genjutsu">AThevon/<wbr>genjutsu</a>
   </div>
 </aside>
 </div>
@@ -1005,7 +1029,8 @@ document.querySelectorAll('.stage').forEach(function (stage) {
         note.hidden = true;
         timer = setTimeout(next, 3000);
       }
-    } else if (video.paused) video.play();
+    } else if (isStill(part)) showStill();
+    else if (video.paused) video.play();
     else video.pause();
   }
   var note = document.createElement('span');
