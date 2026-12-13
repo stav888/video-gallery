@@ -942,6 +942,23 @@
   ]
  },
  {
+  "repo": "hexgrad/kokoro",
+  "category": "Audio",
+  "use": "Small free text-to-speech model that runs on your own computer, for narrating videos.",
+  "can": [
+   "voiceover from text in several languages",
+   "American and British English, Spanish, French, Hindi and more",
+   "Apache 2.0 license"
+  ],
+  "url": "https://github.com/hexgrad/kokoro",
+  "videos": [
+   {
+    "title": "Animated history documentaries with Claude",
+    "url": "https://www.instagram.com/reel/DgPyvxQvL08/"
+   }
+  ]
+ },
+ {
   "repo": "heydamir/unslop",
   "category": "Agent skills",
   "use": "A skill that redesigns AI-looking interfaces so they look intentional.",

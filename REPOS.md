@@ -399,6 +399,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 
 ## Audio
 
+### [hexgrad/kokoro](https://github.com/hexgrad/kokoro)
+- Use: Small free text-to-speech model that runs on your own computer, for narrating videos.
+- Can: voiceover from text in several languages; American and British English, Spanish, French, Hindi and more; Apache 2.0 license
+- Videos: [1](https://www.instagram.com/reel/DgPyvxQvL08/)
+
 ### [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
 - Use: Sound effects for coding agents, described in words and rendered in code.
 - Can: 922 sound designs; builds new sounds; describes audio files; runs on CPU
