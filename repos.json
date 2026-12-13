@@ -1716,6 +1716,23 @@
   ]
  },
  {
+  "repo": "OpenCut-app/OpenCut",
+  "category": "Video creation",
+  "use": "Free open-source video editor, an alternative to CapCut; currently being rewritten from the ground up.",
+  "can": [
+   "classic version runs at opencut.app",
+   "planned: plugins, MCP server for AI agents, headless mode",
+   "MIT license"
+  ],
+  "url": "https://github.com/OpenCut-app/OpenCut",
+  "videos": [
+   {
+    "title": "OpenCut, a free CapCut alternative",
+    "url": "https://vt.tiktok.com/ZSGBMNh2S/"
+   }
+  ]
+ },
+ {
   "repo": "openfilm/openfilm",
   "category": "Unavailable",
   "use": "Mentioned in a video, but GitHub returned not found when checked.",

@@ -625,6 +625,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: transcript-driven cuts; captions; 400+ motion graphic cards; HyperFrames and GSAP
 - Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863)
 
+### [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)
+- Use: Free open-source video editor, an alternative to CapCut; currently being rewritten from the ground up.
+- Can: classic version runs at opencut.app; planned: plugins, MCP server for AI agents, headless mode; MIT license
+- Videos: [1](https://vt.tiktok.com/ZSGBMNh2S/)
+
 ### [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)
 - Use: Turns a coding agent into a full video production studio.
 - Can: research, script, assets, editing, composition; 12 pipelines
