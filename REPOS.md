@@ -590,6 +590,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: HTML, CSS, JS to MP4; deterministic render; edit your footage; local CLI and Studio
 - Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.tiktok.com/@benkimball.ai/video/7710476029168536863), [3](https://x.com/aikangarooking/status/2128327412958273636)
 
+### [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film)
+- Use: Short agent skill that guides a coding agent through making a short film with synced picture and sound from a plain brief.
+- Can: works with Claude Code, Codex, Cursor and others; needs ffmpeg; a strong NVIDIA GPU is recommended; Apache 2.0 license
+- Videos: [1](https://vt.tiktok.com/ZSGB6GuBL/)
+
 ### [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 - Use: Turns a script into an animated stickman video.
 - Can: 20+ styles; voiceover, captions, sound; video-model or code engine

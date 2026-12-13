@@ -1036,6 +1036,23 @@
   ]
  },
  {
+  "repo": "JamesDimachkie/make-the-film",
+  "category": "Video creation",
+  "use": "Short agent skill that guides a coding agent through making a short film with synced picture and sound from a plain brief.",
+  "can": [
+   "works with Claude Code, Codex, Cursor and others",
+   "needs ffmpeg; a strong NVIDIA GPU is recommended",
+   "Apache 2.0 license"
+  ],
+  "url": "https://github.com/JamesDimachkie/make-the-film",
+  "videos": [
+   {
+    "title": "A short film from one sentence",
+    "url": "https://vt.tiktok.com/ZSGB6GuBL/"
+   }
+  ]
+ },
+ {
   "repo": "jeremyckahn/shifty",
   "category": "Animation and graphics",
   "use": "A small, fast TypeScript tweening engine.",
