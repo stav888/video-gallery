@@ -185,10 +185,20 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: photoreal three.js scene; computed physics; single HTML file; records a film of it
 - Videos: [1](https://www.instagram.com/reel/Dgv4mUzsYmi/)
 
+### [aiwithremy/content-principles](https://github.com/aiwithremy/content-principles)
+- Use: Claude skill on the psychology of short videos, for writing and reviewing hooks, scripts and posts without templates.
+- Can: write or audit reel scripts and hooks; works in Claude, or paste the text into ChatGPT; no license file
+- Videos: [1](https://www.facebook.com/share/r/19L8g2tnoy/)
+
 ### [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
 - Use: Anthropic's own plugins and plugin marketplace for Claude Code.
 - Can: official Claude plugins; marketplace for Claude Code
 - Videos: [1](https://www.tiktok.com/@cindiezhu/video/7714984510345022721), [2](https://www.tiktok.com/@viralex.aii/video/7711027016916569376)
+
+### [anthropics/skills](https://github.com/anthropics/skills)
+- Use: Anthropic's official collection of skills for Claude, including skill-creator for building your own skill.
+- Can: skill-creator guides you through a new skill; documents, design and web testing skills; many are Apache 2.0; document skills are not open source
+- Videos: [1](https://www.facebook.com/share/r/19L8g2tnoy/)
 
 ### [AThevon/genjutsu](https://github.com/AThevon/genjutsu)
 - Use: Creative coding skills that animate an interface, give a product its look or build a whole site.

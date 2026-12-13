@@ -166,6 +166,23 @@
   ]
  },
  {
+  "repo": "aiwithremy/content-principles",
+  "category": "Agent skills",
+  "use": "Claude skill on the psychology of short videos, for writing and reviewing hooks, scripts and posts without templates.",
+  "can": [
+   "write or audit reel scripts and hooks",
+   "works in Claude, or paste the text into ChatGPT",
+   "no license file"
+  ],
+  "url": "https://github.com/aiwithremy/content-principles",
+  "videos": [
+   {
+    "title": "A Claude skill that writes video hooks",
+    "url": "https://www.facebook.com/share/r/19L8g2tnoy/"
+   }
+  ]
+ },
+ {
   "repo": "alexgreensh/anidoodle",
   "category": "Animation and graphics",
   "use": "Makes hand-drawn style art and films written entirely as code.",
@@ -219,6 +236,23 @@
    {
     "title": "Claude Code Setup, the official scanner",
     "url": "https://www.tiktok.com/@viralex.aii/video/7711027016916569376"
+   }
+  ]
+ },
+ {
+  "repo": "anthropics/skills",
+  "category": "Agent skills",
+  "use": "Anthropic's official collection of skills for Claude, including skill-creator for building your own skill.",
+  "can": [
+   "skill-creator guides you through a new skill",
+   "documents, design and web testing skills",
+   "many are Apache 2.0; document skills are not open source"
+  ],
+  "url": "https://github.com/anthropics/skills",
+  "videos": [
+   {
+    "title": "A Claude skill that writes video hooks",
+    "url": "https://www.facebook.com/share/r/19L8g2tnoy/"
    }
   ]
  },
