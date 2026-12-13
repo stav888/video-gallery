@@ -1,0 +1,1659 @@
+[
+ {
+  "repo": "achimala/dream-loop",
+  "category": "Agent skills",
+  "use": "Makes your agent build a great-looking game, app or scene by copying a generated target image until it matches.",
+  "can": [
+   "image-generated target screenshot",
+   "separate critic agent",
+   "repeat-until-good loop",
+   "Blender and 3D visuals"
+  ],
+  "url": "https://github.com/achimala/dream-loop",
+  "videos": [
+   {
+    "title": "Five free repos for 3D in Blender",
+    "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
+   }
+  ]
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "category": "Agent skills",
+  "use": "Gives coding agents senior-engineer workflows, from spec to review.",
+  "can": [
+   "slash commands for spec, plan, build, test, review",
+   "quality gates",
+   "works across coding agents"
+  ],
+  "url": "https://github.com/addyosmani/agent-skills",
+  "videos": [
+   {
+    "title": "Five Claude Code plugins, each under a minute",
+    "url": "https://www.tiktok.com/@cindiezhu/video/7714984510345022721"
+   }
+  ]
+ },
+ {
+  "repo": "ahujasid/mcp-for-blender",
+  "category": "3D and games",
+  "use": "Lets an AI model control Blender and build 3D scenes from prompts.",
+  "can": [
+   "MCP server plus Blender add-on",
+   "create and edit objects, materials, scenes"
+  ],
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "videos": [
+   {
+    "title": "Build 3D worlds from a description with Blender Skills",
+    "url": "https://www.tiktok.com/@pelegdror/video/7713406492426226962"
+   },
+   {
+    "title": "Make minimal line-art story videos with Claude",
+    "url": "https://www.instagram.com/reel/Dgt96WGPxAm/"
+   },
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   },
+   {
+    "title": "Five free repos for 3D in Blender",
+    "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
+   },
+   {
+    "title": "A free way to put Claude inside Blender",
+    "url": "https://www.tiktok.com/@viralex.aii/video/7709418613077232929"
+   },
+   {
+    "title": "Anatomy videos with Claude, Krita, and PixiJS",
+    "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   },
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "airbnb/lottie-web",
+  "category": "Animation and graphics",
+  "use": "Plays After Effects animations natively on web and mobile.",
+  "can": [
+   "renders Bodymovin JSON",
+   "web, Android, iOS, React Native",
+   "lightweight vector animation"
+  ],
+  "url": "https://github.com/airbnb/lottie-web",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   },
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "AirsupHQ/factory-skill",
+  "category": "Agent skills",
+  "use": "Turns a one-line description into a live 3D factory simulation.",
+  "can": [
+   "real discrete event simulation",
+   "tilt-shift miniature look",
+   "single HTML file",
+   "no API keys"
+  ],
+  "url": "https://github.com/AirsupHQ/factory-skill",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "AirsupHQ/machine-skill",
+  "category": "Agent skills",
+  "use": "Turns a one-line description of a machine into an interactive 3D simulation.",
+  "can": [
+   "photoreal three.js scene",
+   "computed physics",
+   "single HTML file",
+   "records a film of it"
+  ],
+  "url": "https://github.com/AirsupHQ/machine-skill",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "alexgreensh/anidoodle",
+  "category": "Animation and graphics",
+  "use": "Makes hand-drawn style art and films written entirely as code.",
+  "can": [
+   "32 styles",
+   "illustrations, explainers, launch films",
+   "code-made sound",
+   "same output every render"
+  ],
+  "url": "https://github.com/alexgreensh/anidoodle",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "Anionex/banana-slides",
+  "category": "Slides and documents",
+  "use": "Generates an editable slide deck from an idea, outline or document.",
+  "can": [
+   "prompt to slides",
+   "custom templates",
+   "edit by chatting",
+   "PPTX export",
+   "runs with Docker"
+  ],
+  "url": "https://github.com/Anionex/banana-slides",
+  "videos": [
+   {
+    "title": "Five free repos for Nano Banana 3",
+    "url": "https://www.tiktok.com/@nsaraevhq/video/7718352776631438614"
+   }
+  ]
+ },
+ {
+  "repo": "anthropics/claude-plugins-official",
+  "category": "Agent skills",
+  "use": "Anthropic's own plugins and plugin marketplace for Claude Code.",
+  "can": [
+   "official Claude plugins",
+   "marketplace for Claude Code"
+  ],
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "videos": [
+   {
+    "title": "Five Claude Code plugins, each under a minute",
+    "url": "https://www.tiktok.com/@cindiezhu/video/7714984510345022721"
+   },
+   {
+    "title": "Claude Code Setup, the official scanner",
+    "url": "https://www.tiktok.com/@viralex.aii/video/7711027016916569376"
+   }
+  ]
+ },
+ {
+  "repo": "arjun988/blender-skills",
+  "category": "3D and games",
+  "use": "A large skill pack that makes a coding agent work as a Blender technical artist.",
+  "can": [
+   "95 skills",
+   "modeling to engine export",
+   "runs through Blender MCP",
+   "Claude Code, Cursor, Codex"
+  ],
+  "url": "https://github.com/arjun988/blender-skills",
+  "videos": [
+   {
+    "title": "Build 3D worlds from a description with Blender Skills",
+    "url": "https://www.tiktok.com/@pelegdror/video/7713406492426226962"
+   },
+   {
+    "title": "Three free skills that turn Claude Code into a motion studio",
+    "url": "https://www.instagram.com/reel/DguQcg3zzIB/"
+   }
+  ]
+ },
+ {
+  "repo": "Aryanutkarsh/SeeCode",
+  "category": "Diagrams and design",
+  "use": "Turns a short spec into an animated diagram you can explore.",
+  "can": [
+   "one HTML file",
+   "hover and click walkthrough",
+   "export SVG, PNG, GIF, MP4",
+   "agent skill"
+  ],
+  "url": "https://github.com/Aryanutkarsh/SeeCode",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "BabylonJS/Babylon.js",
+  "category": "3D and games",
+  "use": "A full 3D game and rendering engine in JavaScript.",
+  "can": [
+   "WebGL rendering",
+   "games and 3D apps in the browser",
+   "TypeScript",
+   "online playground"
+  ],
+  "url": "https://github.com/BabylonJS/Babylon.js",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "blender/blender",
+  "category": "3D and games",
+  "use": "The free, complete 3D creation program (official mirror).",
+  "can": [
+   "modeling, rigging, animation, simulation, rendering, compositing, video editing"
+  ],
+  "url": "https://github.com/blender/blender",
+  "videos": [
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   },
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   },
+   {
+    "title": "Same scene, four ways to make it with Claude",
+    "url": "https://x.com/aura_uniiiii/status/2126107363191234774"
+   }
+  ]
+ },
+ {
+  "repo": "cheaper-inference/OmniRoute",
+  "category": "AI tools and models",
+  "use": "One API that routes requests to many AI providers, including free tiers.",
+  "can": [
+   "OpenAI-compatible endpoint",
+   "automatic fallback",
+   "quota tracking",
+   "token compression"
+  ],
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "videos": [
+   {
+    "title": "Five Claude Code plugins, each under a minute",
+    "url": "https://www.tiktok.com/@cindiezhu/video/7714984510345022721"
+   }
+  ]
+ },
+ {
+  "repo": "chongdashu/unreal-mcp",
+  "category": "3D and games",
+  "use": "Controls Unreal Engine with natural language through an AI assistant.",
+  "can": [
+   "MCP server",
+   "create and edit actors and Blueprints",
+   "experimental"
+  ],
+  "url": "https://github.com/chongdashu/unreal-mcp",
+  "videos": [
+   {
+    "title": "Anatomy videos with Claude, Krita, and PixiJS",
+    "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   }
+  ]
+ },
+ {
+  "repo": "Comfy-Org/ComfyUI",
+  "category": "AI tools and models",
+  "use": "A node-based app for running image, video, 3D and audio AI models locally.",
+  "can": [
+   "visual node workflows",
+   "many open models",
+   "low-VRAM support",
+   "API"
+  ],
+  "url": "https://github.com/Comfy-Org/ComfyUI",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "CoplayDev/unity-mcp",
+  "category": "3D and games",
+  "use": "Lets an AI assistant operate the Unity Editor.",
+  "can": [
+   "MCP server",
+   "scenes, assets, C# scripts, tests, builds"
+  ],
+  "url": "https://github.com/CoplayDev/unity-mcp",
+  "videos": [
+   {
+    "title": "Make minimal line-art story videos with Claude",
+    "url": "https://www.instagram.com/reel/Dgt96WGPxAm/"
+   }
+  ]
+ },
+ {
+  "repo": "CreateJS/TweenJS",
+  "category": "Animation and graphics",
+  "use": "A simple JavaScript library for tweening values and CSS.",
+  "can": [
+   "chainable tweens",
+   "object and CSS properties",
+   "callbacks"
+  ],
+  "url": "https://github.com/CreateJS/TweenJS",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "danielenger/Principled-Baker",
+  "category": "3D and games",
+  "use": "A Blender add-on that bakes PBR textures in a few clicks.",
+  "can": [
+   "auto-detects channels",
+   "batch baking",
+   "made for Blender 2.79/2.80"
+  ],
+  "url": "https://github.com/danielenger/Principled-Baker",
+  "videos": [
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "danielgatis/rembg",
+  "category": "Images and video processing",
+  "use": "Removes the background from images.",
+  "can": [
+   "command line, Python library, HTTP server or Docker",
+   "runs locally",
+   "GPU or CPU"
+  ],
+  "url": "https://github.com/danielgatis/rembg",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "darkroomengineering/lenis",
+  "category": "Animation and graphics",
+  "use": "Adds smooth scrolling to websites.",
+  "can": [
+   "few KB, no dependencies",
+   "native scroll",
+   "parallax and WebGL scroll sync"
+  ],
+  "url": "https://github.com/darkroomengineering/lenis",
+  "videos": [
+   {
+    "title": "A layered 3D sky website with Claude and Higgsfield",
+    "url": "https://www.tiktok.com/@webloved/video/7715958150653824278"
+   }
+  ]
+ },
+ {
+  "repo": "DepthAnything/Depth-Anything-V2",
+  "category": "AI tools and models",
+  "use": "Estimates a depth map from a single image.",
+  "can": [
+   "several model sizes",
+   "fine detail",
+   "image and video depth"
+  ],
+  "url": "https://github.com/DepthAnything/Depth-Anything-V2",
+  "videos": [
+   {
+    "title": "Turn any image into a music visualizer",
+    "url": "https://www.instagram.com/reel/DgwDBRWNmWv/"
+   }
+  ]
+ },
+ {
+  "repo": "dramaclaw/dramaclaw",
+  "category": "Video creation",
+  "use": "Takes a script all the way to a finished AI film, ad or drama.",
+  "can": [
+   "storyboard, assets, video generation in one pipeline"
+  ],
+  "url": "https://github.com/dramaclaw/dramaclaw",
+  "videos": [
+   {
+    "title": "DramaClaw directs a short film on your machine",
+    "url": "https://www.tiktok.com/@marketerhub.ai/video/7703544924020411661"
+   }
+  ]
+ },
+ {
+  "repo": "drawcall/Proton",
+  "category": "Animation and graphics",
+  "use": "A JavaScript particle effects library.",
+  "can": [
+   "fire, fireworks, explosions",
+   "2D and 3D versions",
+   "works with React and Pixi"
+  ],
+  "url": "https://github.com/drawcall/Proton",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "dreammis/social-auto-upload",
+  "category": "Publishing",
+  "use": "Uploads videos automatically to several social platforms.",
+  "can": [
+   "TikTok, YouTube, Bilibili, Douyin and more",
+   "command line",
+   "agent skill"
+  ],
+  "url": "https://github.com/dreammis/social-auto-upload",
+  "videos": [
+   {
+    "title": "Post to sixteen platforms from your machine",
+    "url": "https://www.tiktok.com/@agilesingh/video/7704706431844633876"
+   }
+  ]
+ },
+ {
+  "repo": "elayadesign/ai-design-skills",
+  "category": "Agent skills",
+  "use": "Design skills for AI coding tools: landing pages and Figma work.",
+  "can": [
+   "builds landing pages with copy and visual system",
+   "structured Figma design"
+  ],
+  "url": "https://github.com/elayadesign/ai-design-skills",
+  "videos": [
+   {
+    "title": "A landing page that asks before it builds",
+    "url": "https://www.tiktok.com/@jesseeisenbart/video/7705150719107648775"
+   }
+  ]
+ },
+ {
+  "repo": "elvarofficial/teardown",
+  "category": "Agent skills",
+  "use": "A Claude Code skill that turns any machine into a 3D simulator you can take apart.",
+  "can": [
+   "offline HTML page",
+   "live readouts",
+   "exploded view",
+   "records video with sound"
+  ],
+  "url": "https://github.com/elvarofficial/teardown",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "ersinkoc/AI-Video-Factory",
+  "category": "Video creation",
+  "use": "Turns a topic into a narrated, animated YouTube video.",
+  "can": [
+   "script, shots and vector art by Claude agents",
+   "Remotion render",
+   "Shorts from footage",
+   "web studio with approvals"
+  ],
+  "url": "https://github.com/ersinkoc/AI-Video-Factory",
+  "videos": [
+   {
+    "title": "One topic, a narrated YouTube video",
+    "url": "https://www.tiktok.com/@gittrend.io/video/7711163519055465749"
+   }
+  ]
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "category": "Diagrams and design",
+  "use": "A virtual whiteboard with a hand-drawn look.",
+  "can": [
+   "diagrams and wireframes",
+   "live collaboration",
+   "embeddable React component"
+  ],
+  "url": "https://github.com/excalidraw/excalidraw",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "facebookresearch/sam-3d-objects",
+  "category": "AI tools and models",
+  "use": "Reconstructs 3D objects from a single photo.",
+  "can": [
+   "full 3D shape and texture of objects in real images",
+   "foundation model from Meta"
+  ],
+  "url": "https://github.com/facebookresearch/sam-3d-objects",
+  "videos": [
+   {
+    "title": "Five free repos for 3D in Blender",
+    "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
+   }
+  ]
+ },
+ {
+  "repo": "FFmpeg/FFmpeg",
+  "category": "Images and video processing",
+  "use": "The standard toolkit for converting and processing audio and video.",
+  "can": [
+   "convert, cut, filter, stream",
+   "command line and libraries"
+  ],
+  "url": "https://github.com/FFmpeg/FFmpeg",
+  "videos": [
+   {
+    "title": "Make minimal line-art story videos with Claude",
+    "url": "https://www.instagram.com/reel/Dgt96WGPxAm/"
+   },
+   {
+    "title": "Anatomy videos with Claude, Krita, and PixiJS",
+    "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   }
+  ]
+ },
+ {
+  "repo": "FlashML-org/FreeVideo",
+  "category": "Video creation",
+  "use": "Generates AI video on your own computer with modest hardware.",
+  "can": [
+   "runs MiniMax H3 from 8 GB VRAM",
+   "Windows, macOS preview, Linux",
+   "usable by coding agents"
+  ],
+  "url": "https://github.com/FlashML-org/FreeVideo",
+  "videos": [
+   {
+    "title": "Run a top AI video model free on a gaming PC",
+    "url": "https://www.instagram.com/reel/DgxpwN0BT6x/"
+   }
+  ]
+ },
+ {
+  "repo": "franciscop/ola",
+  "category": "Animation and graphics",
+  "use": "Smoothly interpolates numbers in real time.",
+  "can": [
+   "tiny library",
+   "several values at once",
+   "custom duration"
+  ],
+  "url": "https://github.com/franciscop/ola",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "GabrielVigioli/video-studio",
+  "category": "Video creation",
+  "use": "A Windows desktop app for producing YouTube videos with Claude Code.",
+  "can": [
+   "channels and episodes",
+   "approval steps",
+   "frame notes",
+   "review timeline",
+   "bring your own video engine"
+  ],
+  "url": "https://github.com/GabrielVigioli/video-studio",
+  "videos": [
+   {
+    "title": "Video Studio, a desk for making videos with Claude",
+    "url": "https://www.tiktok.com/@github.signals/video/7718458997178748168"
+   }
+  ]
+ },
+ {
+  "repo": "Garinmckayl/anima",
+  "category": "Agent skills",
+  "use": "A skill that turns a biology question into an interactive, sourced figure.",
+  "can": [
+   "isometric live page",
+   "togglable mechanism",
+   "citation for every number"
+  ],
+  "url": "https://github.com/Garinmckayl/anima",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "gavrielc/Nano-PDF",
+  "category": "Slides and documents",
+  "use": "Edits PDF slides with plain-language requests.",
+  "can": [
+   "uses Gemini image model",
+   "adds new slides",
+   "keeps text searchable",
+   "command line"
+  ],
+  "url": "https://github.com/gavrielc/Nano-PDF",
+  "videos": [
+   {
+    "title": "Five free repos for Nano Banana 3",
+    "url": "https://www.tiktok.com/@nsaraevhq/video/7718352776631438614"
+   }
+  ]
+ },
+ {
+  "repo": "godotengine/godot",
+  "category": "3D and games",
+  "use": "A free 2D and 3D game engine.",
+  "can": [
+   "one-click export to desktop, mobile, web",
+   "MIT license"
+  ],
+  "url": "https://github.com/godotengine/godot",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "google-ai-edge/mediapipe",
+  "category": "AI tools and models",
+  "use": "Ready-made on-device machine learning for camera, audio and text.",
+  "can": [
+   "face, hand and pose tracking",
+   "Android, iOS, web, desktop"
+  ],
+  "url": "https://github.com/google-ai-edge/mediapipe",
+  "videos": [
+   {
+    "title": "Turn any image into a music visualizer",
+    "url": "https://www.instagram.com/reel/DgwDBRWNmWv/"
+   }
+  ]
+ },
+ {
+  "repo": "google-gemini/demolab",
+  "category": "Agent skills",
+  "use": "Creative and frontend agent skills from the Gemini team.",
+  "can": [
+   "frontend design",
+   "deep research",
+   "parallax and demo effects"
+  ],
+  "url": "https://github.com/google-gemini/demolab",
+  "videos": [
+   {
+    "title": "Five free repos for Nano Banana 3",
+    "url": "https://www.tiktok.com/@nsaraevhq/video/7718352776631438614"
+   }
+  ]
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "category": "Developer tools",
+  "use": "Turns a codebase and its documents into a searchable knowledge graph.",
+  "can": [
+   "/graphify skill",
+   "dependency tracing",
+   "local parsing",
+   "shared context for agents"
+  ],
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "videos": [
+   {
+    "title": "Five Claude Code plugins, each under a minute",
+    "url": "https://www.tiktok.com/@cindiezhu/video/7714984510345022721"
+   }
+  ]
+ },
+ {
+  "repo": "greensock/GSAP",
+  "category": "Animation and graphics",
+  "use": "A high-performance JavaScript animation library.",
+  "can": [
+   "timelines",
+   "ScrollTrigger",
+   "CSS, SVG, canvas, React",
+   "free including plugins"
+  ],
+  "url": "https://github.com/greensock/GSAP",
+  "videos": [
+   {
+    "title": "A layered 3D sky website with Claude and Higgsfield",
+    "url": "https://www.tiktok.com/@webloved/video/7715958150653824278"
+   }
+  ]
+ },
+ {
+  "repo": "h4ckf0r0day/obscura",
+  "category": "Developer tools",
+  "use": "A lightweight headless browser for AI agents and web scraping.",
+  "can": [
+   "written in Rust",
+   "works with Puppeteer and Playwright",
+   "screenshots and PDF export"
+  ],
+  "url": "https://github.com/h4ckf0r0day/obscura",
+  "videos": [
+   {
+    "title": "Obscura, a browser built for AI agents",
+    "url": "https://www.facebook.com/share/r/1MD2q3xmi3/"
+   }
+  ]
+ },
+ {
+  "repo": "heydamir/unslop",
+  "category": "Agent skills",
+  "use": "A skill that redesigns AI-looking interfaces so they look intentional.",
+  "can": [
+   "finds generic patterns",
+   "sets a design direction",
+   "fixes screens pass by pass"
+  ],
+  "url": "https://github.com/heydamir/unslop",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "category": "Video creation",
+  "use": "Makes videos by writing HTML, built for AI agents.",
+  "can": [
+   "HTML, CSS, JS to MP4",
+   "deterministic render",
+   "edit your footage",
+   "local CLI and Studio"
+  ],
+  "url": "https://github.com/heygen-com/hyperframes",
+  "videos": [
+   {
+    "title": "Four free repos that turn Claude Code into a video editor",
+    "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
+   },
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "hjwdzh/QuadriFlow",
+  "category": "3D and games",
+  "use": "Converts a triangle mesh into a clean quad mesh.",
+  "can": [
+   "automatic retopology",
+   "command line",
+   "C++"
+  ],
+  "url": "https://github.com/hjwdzh/QuadriFlow",
+  "videos": [
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "HUANGCHIHHUNGLeo/claude-real-video",
+  "category": "Images and video processing",
+  "use": "Lets an AI model watch a video through key frames and a transcript.",
+  "can": [
+   "URL or local file",
+   "scene-aware deduplicated frames",
+   "runs locally"
+  ],
+  "url": "https://github.com/HUANGCHIHHUNGLeo/claude-real-video",
+  "videos": [
+   {
+    "title": "Reel: let an AI watch a video (gittrend.io)",
+    "url": "https://www.instagram.com/reel/DgtKBkZhMPN/"
+   }
+  ]
+ },
+ {
+  "repo": "jeremyckahn/shifty",
+  "category": "Animation and graphics",
+  "use": "A small, fast TypeScript tweening engine.",
+  "can": [
+   "playback control",
+   "promises",
+   "extension hooks"
+  ],
+  "url": "https://github.com/jeremyckahn/shifty",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "jonobr1/two.js",
+  "category": "Animation and graphics",
+  "use": "A 2D drawing API that renders to SVG, canvas or WebGL.",
+  "can": [
+   "one API, three renderers",
+   "SVG import",
+   "vector shapes and animation"
+  ],
+  "url": "https://github.com/jonobr1/two.js",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "juliangarnier/anime",
+  "category": "Animation and graphics",
+  "use": "A light JavaScript animation engine (anime.js).",
+  "can": [
+   "CSS, SVG, HTML, WebGL",
+   "timelines",
+   "visual editor"
+  ],
+  "url": "https://github.com/juliangarnier/anime",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "kajisho5/ffmpeg-skill",
+  "category": "Images and video processing",
+  "use": "Gives a coding agent a local video editor built on FFmpeg.",
+  "can": [
+   "cut, captions, reframe, loudness, platform exports",
+   "MCP server",
+   "no cloud"
+  ],
+  "url": "https://github.com/kajisho5/ffmpeg-skill",
+  "videos": [
+   {
+    "title": "Edit a video by talking to Claude",
+    "url": "https://www.tiktok.com/@nicksrv.clips/video/7703627724249697558"
+   }
+  ]
+ },
+ {
+  "repo": "kaomei/stickman-video-director",
+  "category": "Video creation",
+  "use": "Turns a script into an animated stickman video.",
+  "can": [
+   "20+ styles",
+   "voiceover, captions, sound",
+   "video-model or code engine"
+  ],
+  "url": "https://github.com/kaomei/stickman-video-director",
+  "videos": [
+   {
+    "title": "Three free ways to animate with Claude",
+    "url": "https://www.tiktok.com/@saraev.clips/video/7712758133264846082"
+   }
+  ]
+ },
+ {
+  "repo": "KDE/krita",
+  "category": "Diagrams and design",
+  "use": "A free professional digital painting application.",
+  "can": [
+   "illustration, comics, concept art, textures, 2D animation"
+  ],
+  "url": "https://github.com/KDE/krita",
+  "videos": [
+   {
+    "title": "Anatomy videos with Claude, Krita, and PixiJS",
+    "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   }
+  ]
+ },
+ {
+  "repo": "konvajs/konva",
+  "category": "Animation and graphics",
+  "use": "An HTML5 canvas framework for interactive graphics.",
+  "can": [
+   "events, drag and drop, transforms",
+   "editors, whiteboards, diagrams",
+   "export"
+  ],
+  "url": "https://github.com/konvajs/konva",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "krishhgg/Insomnia",
+  "category": "Developer tools",
+  "use": "A macOS menu bar app that keeps a MacBook awake for a set time.",
+  "can": [
+   "lid-closed sessions for long agent runs",
+   "timer",
+   "experimental, Apple Silicon"
+  ],
+  "url": "https://github.com/krishhgg/Insomnia",
+  "videos": [
+   {
+    "title": "Insomnia keeps Claude Code running with the lid closed",
+    "url": "https://www.tiktok.com/@duncanrogoff/video/7712798119183912206"
+   }
+  ]
+ },
+ {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "category": "Video creation",
+  "use": "99 film styles a coding agent can use to make films purely in code.",
+  "can": [
+   "ready style prompts with demo films",
+   "no video model",
+   "best with Claude"
+  ],
+  "url": "https://github.com/lemomo-ai/lemo-opuscar",
+  "videos": [
+   {
+    "title": "Three free skills that turn Claude Code into a motion studio",
+    "url": "https://www.instagram.com/reel/DguQcg3zzIB/"
+   },
+   {
+    "title": "One sentence into an animated short",
+    "url": "https://www.tiktok.com/@mr_pynk/video/7708039356954594593"
+   }
+  ]
+ },
+ {
+  "repo": "Leonxlnx/earshot",
+  "category": "Audio",
+  "use": "Sound effects for coding agents, described in words and rendered in code.",
+  "can": [
+   "922 sound designs",
+   "builds new sounds",
+   "describes audio files",
+   "runs on CPU"
+  ],
+  "url": "https://github.com/Leonxlnx/earshot",
+  "videos": [
+   {
+    "title": "Three free skills that turn Claude Code into a motion studio",
+    "url": "https://www.instagram.com/reel/DguQcg3zzIB/"
+   }
+  ]
+ },
+ {
+  "repo": "Li-Evan/awesome-opus-5.5-video-prompts",
+  "category": "Prompts and references",
+  "use": "A collection of real prompts people used to make videos with Claude Opus 5.5.",
+  "can": [
+   "334 verified prompts with previews",
+   "English and Chinese",
+   "director's toolkit"
+  ],
+  "url": "https://github.com/Li-Evan/awesome-opus-5.5-video-prompts",
+  "videos": [
+   {
+    "title": "Five libraries of Claude motion prompts",
+    "url": "https://www.instagram.com/p/DgHktiyCJyT/"
+   }
+  ]
+ },
+ {
+  "repo": "livliv-dev/player",
+  "category": "Animation and graphics",
+  "use": "A small web player for living 2.5D anime characters.",
+  "can": [
+   "lip sync",
+   "webcam face tracking",
+   "VRM and layered PSD",
+   "WebGL2"
+  ],
+  "url": "https://github.com/livliv-dev/player",
+  "videos": [
+   {
+    "title": "A webcam avatar in a few lines of code",
+    "url": "https://www.tiktok.com/@github.signals/video/7704890735065042184"
+   }
+  ]
+ },
+ {
+  "repo": "lume/lume",
+  "category": "3D and games",
+  "use": "Build 3D scenes with HTML elements.",
+  "can": [
+   "custom web components",
+   "CSS3D and WebGL mixed"
+  ],
+  "url": "https://github.com/lume/lume",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "ManimCommunity/manim",
+  "category": "Animation and graphics",
+  "use": "A Python engine for math and explainer animations.",
+  "can": [
+   "precise programmatic animation",
+   "formulas and graphs",
+   "3Blue1Brown style"
+  ],
+  "url": "https://github.com/ManimCommunity/manim",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "mattdesl/gifenc",
+  "category": "Images and video processing",
+  "use": "A fast JavaScript GIF encoder.",
+  "can": [
+   "browser and Node",
+   "color quantizing",
+   "web worker support"
+  ],
+  "url": "https://github.com/mattdesl/gifenc",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "meta/astryx",
+  "category": "Diagrams and design",
+  "use": "Meta's open design system for React.",
+  "can": [
+   "150+ accessible components",
+   "theming",
+   "dark mode",
+   "templates",
+   "agent-friendly CLI"
+  ],
+  "url": "https://github.com/meta/astryx",
+  "videos": [
+   {
+    "title": "Astryx, a design system for agents",
+    "url": "https://www.tiktok.com/@git.radar/video/7706009663698963733"
+   }
+  ]
+ },
+ {
+  "repo": "microsoft/TRELLIS.2",
+  "category": "AI tools and models",
+  "use": "Generates a textured 3D model from an image.",
+  "can": [
+   "high resolution",
+   "PBR materials",
+   "complex shapes"
+  ],
+  "url": "https://github.com/microsoft/TRELLIS.2",
+  "videos": [
+   {
+    "title": "Five free repos for 3D in Blender",
+    "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
+   }
+  ]
+ },
+ {
+  "repo": "Misakago/langcore-live2d-studio",
+  "category": "Animation and graphics",
+  "use": "A browser studio for a layered Live2D-style character that moves and talks.",
+  "can": [
+   "47-layer rig",
+   "physics",
+   "local face tracking",
+   "character art not for commercial use"
+  ],
+  "url": "https://github.com/Misakago/langcore-live2d-studio",
+  "videos": [
+   {
+    "title": "Five free repos for Nano Banana 3",
+    "url": "https://www.tiktok.com/@nsaraevhq/video/7718352776631438614"
+   }
+  ]
+ },
+ {
+  "repo": "Moh4696/cinematic-skill",
+  "category": "Video creation",
+  "use": "A skill that makes narrated documentary-style films entirely from code.",
+  "can": [
+   "script, voice, licensed photos, camera moves, captions",
+   "no generated video"
+  ],
+  "url": "https://github.com/Moh4696/cinematic-skill",
+  "videos": [
+   {
+    "title": "Narrated films built entirely from code",
+    "url": "https://www.tiktok.com/@the.igniting.studio/video/7708911814284676374"
+   }
+  ]
+ },
+ {
+  "repo": "moritzkremb/claude-eyes",
+  "category": "Images and video processing",
+  "use": "Lets coding agents watch videos and measure how they were edited.",
+  "can": [
+   "index once",
+   "search and zoom",
+   "cuts, pace, loudness, colors",
+   "runs locally"
+  ],
+  "url": "https://github.com/moritzkremb/claude-eyes",
+  "videos": [
+   {
+    "title": "Claude Eyes: let Claude watch a video",
+    "url": "https://www.facebook.com/share/r/1FY6tREKBA/"
+   }
+  ]
+ },
+ {
+  "repo": "motion-canvas/motion-canvas",
+  "category": "Animation and graphics",
+  "use": "A TypeScript library and editor for animated explainer videos.",
+  "can": [
+   "code-based vector animation",
+   "live preview",
+   "voice-over sync"
+  ],
+  "url": "https://github.com/motion-canvas/motion-canvas",
+  "videos": [
+   {
+    "title": "Make minimal line-art story videos with Claude",
+    "url": "https://www.instagram.com/reel/Dgt96WGPxAm/"
+   },
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   },
+   {
+    "title": "Same scene, four ways to make it with Claude",
+    "url": "https://x.com/aura_uniiiii/status/2126107363191234774"
+   }
+  ]
+ },
+ {
+  "repo": "motiondivision/motion",
+  "category": "Animation and graphics",
+  "use": "An animation library for React, JavaScript and Vue (formerly Framer Motion).",
+  "can": [
+   "springs, gestures, layout and scroll animations"
+  ],
+  "url": "https://github.com/motiondivision/motion",
+  "videos": [
+   {
+    "title": "A full website with Claude Code and two add-ons",
+    "url": "https://www.tiktok.com/@bob.curtis.creator/video/7696651225948785942"
+   },
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "Motionsites-AI/claude-skill",
+  "category": "Agent skills",
+  "use": "A skill that makes Claude build cinematic landing pages from finished designs.",
+  "can": [
+   "16 design prompts",
+   "adapts copy and media",
+   "checks a screenshot and fixes"
+  ],
+  "url": "https://github.com/Motionsites-AI/claude-skill",
+  "videos": [
+   {
+    "title": "MotionSites, a skill of website designs",
+    "url": "https://www.tiktok.com/@nicksaraevdaily/video/7703291556622601495"
+   }
+  ]
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "category": "3D and games",
+  "use": "The most widely used JavaScript 3D library.",
+  "can": [
+   "scenes, cameras, materials",
+   "WebGL and WebGPU"
+  ],
+  "url": "https://github.com/mrdoob/three.js",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   },
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   },
+   {
+    "title": "Same scene, four ways to make it with Claude",
+    "url": "https://x.com/aura_uniiiii/status/2126107363191234774"
+   }
+  ]
+ },
+ {
+  "repo": "nateherkai/herk-edit-kit",
+  "category": "Video creation",
+  "use": "A kit for editing videos and Shorts with Codex or Claude Code.",
+  "can": [
+   "transcript-driven cuts",
+   "captions",
+   "400+ motion graphic cards",
+   "HyperFrames and GSAP"
+  ],
+  "url": "https://github.com/nateherkai/herk-edit-kit",
+  "videos": [
+   {
+    "title": "Four free repos that turn Claude Code into a video editor",
+    "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
+   }
+  ]
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "category": "Agent skills",
+  "use": "A skill that gives an AI design knowledge for professional UI and UX.",
+  "can": [
+   "generates a design system from your project",
+   "many platforms and frameworks"
+  ],
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "videos": [
+   {
+    "title": "A full website with Claude Code and two add-ons",
+    "url": "https://www.tiktok.com/@bob.curtis.creator/video/7696651225948785942"
+   }
+  ]
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "category": "Diagrams and design",
+  "use": "An open, local-first AI design workspace.",
+  "can": [
+   "prototypes, websites, slides, images and video",
+   "team sharing",
+   "uses your coding agent"
+  ],
+  "url": "https://github.com/nexu-io/open-design",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "niazmorshed2007/reanimate",
+  "category": "Agent skills",
+  "use": "A skill that reverse-engineers an animation and rebuilds it in your code.",
+  "can": [
+   "from live site, video, GIF or Lottie",
+   "compares frames until it matches"
+  ],
+  "url": "https://github.com/niazmorshed2007/reanimate",
+  "videos": [
+   {
+    "title": "Copy a website animation into code",
+    "url": "https://www.tiktok.com/@github.signals/video/7703432270207520052"
+   }
+  ]
+ },
+ {
+  "repo": "Nutlope/hallmark",
+  "category": "Agent skills",
+  "use": "A design skill that stops AI-built pages from looking AI-built.",
+  "can": [
+   "50 themes",
+   "redesign and audit",
+   "checks the result in a real browser"
+  ],
+  "url": "https://github.com/Nutlope/hallmark",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "openfilm/openfilm",
+  "category": "Unavailable",
+  "use": "Mentioned in a video, but GitHub returned not found when checked.",
+  "can": [
+   "no information available"
+  ],
+  "url": "https://github.com/openfilm/openfilm",
+  "videos": [
+   {
+    "title": "Four free repos that turn Claude Code into a video editor",
+    "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
+   }
+  ]
+ },
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "category": "Video creation",
+  "use": "Turns a coding agent into a full video production studio.",
+  "can": [
+   "research, script, assets, editing, composition",
+   "12 pipelines"
+  ],
+  "url": "https://github.com/OpenMontageInc/OpenMontage",
+  "videos": [
+   {
+    "title": "Four free repos that turn Claude Code into a video editor",
+    "url": "https://www.tiktok.com/@benkimball.ai/video/7710476029168536863"
+   }
+  ]
+ },
+ {
+  "repo": "pixijs/pixijs",
+  "category": "Animation and graphics",
+  "use": "A fast 2D WebGL and WebGPU engine for the web.",
+  "can": [
+   "sprites, text, vector shapes",
+   "mouse and touch",
+   "games and interactive apps"
+  ],
+  "url": "https://github.com/pixijs/pixijs",
+  "videos": [
+   {
+    "title": "Anatomy videos with Claude, Krita, and PixiJS",
+    "url": "https://www.instagram.com/reel/DgxIehcgd_v/"
+   }
+  ]
+ },
+ {
+  "repo": "remotion-dev/remotion",
+  "category": "Video creation",
+  "use": "Makes videos programmatically with React.",
+  "can": [
+   "video as code",
+   "editor",
+   "batch rendering"
+  ],
+  "url": "https://github.com/remotion-dev/remotion",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   },
+   {
+    "title": "Same scene, four ways to make it with Claude",
+    "url": "https://x.com/aura_uniiiii/status/2126107363191234774"
+   }
+  ]
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "category": "Agent skills",
+  "use": "Official skills that teach agents to work well in Remotion projects.",
+  "can": [
+   "best practices for Claude Code, Codex, Cursor and others"
+  ],
+  "url": "https://github.com/remotion-dev/skills",
+  "videos": [
+   {
+    "title": "Animation repos for AI coding agents",
+    "url": "https://x.com/WasimShips/status/2126356476700610837"
+   }
+  ]
+ },
+ {
+  "repo": "robingg1/CodeV",
+  "category": "Video creation",
+  "use": "Research code where an agent plans a video in code, then renders the final footage.",
+  "can": [
+   "motion and camera control",
+   "proxy then render",
+   "self-verification"
+  ],
+  "url": "https://github.com/robingg1/CodeV",
+  "videos": [
+   {
+    "title": "CodeV: AI video directed by writing code",
+    "url": "https://www.tiktok.com/@github.signals/video/7718108661339507986"
+   }
+  ]
+ },
+ {
+  "repo": "rough-stuff/rough",
+  "category": "Animation and graphics",
+  "use": "Draws graphics in a hand-drawn, sketchy style (Rough.js).",
+  "can": [
+   "canvas and SVG",
+   "lines, shapes, fills"
+  ],
+  "url": "https://github.com/rough-stuff/rough",
+  "videos": [
+   {
+    "title": "Make minimal line-art story videos with Claude",
+    "url": "https://www.instagram.com/reel/Dgt96WGPxAm/"
+   }
+  ]
+ },
+ {
+  "repo": "sentfromspacevr/robust-weight-transfer",
+  "category": "3D and games",
+  "use": "A Blender add-on for smooth one-click weight transfer between meshes.",
+  "can": [
+   "clothing rigging",
+   "no manual weight painting"
+  ],
+  "url": "https://github.com/sentfromspacevr/robust-weight-transfer",
+  "videos": [
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "thedotmack/claude-mem",
+  "category": "Developer tools",
+  "use": "Gives coding agents memory across sessions.",
+  "can": [
+   "takes notes while you work",
+   "loads relevant context next time",
+   "many agents supported"
+  ],
+  "url": "https://github.com/thedotmack/claude-mem",
+  "videos": [
+   {
+    "title": "Five Claude Code plugins, each under a minute",
+    "url": "https://www.tiktok.com/@cindiezhu/video/7714984510345022721"
+   }
+  ]
+ },
+ {
+  "repo": "Tripo-Developer/Tripo-Studio-MCP",
+  "category": "3D and games",
+  "use": "Creates and exports 3D models with Tripo Studio from an AI agent.",
+  "can": [
+   "text or image to 3D",
+   "refine, rig, animate, export",
+   "MCP plus skill"
+  ],
+  "url": "https://github.com/Tripo-Developer/Tripo-Studio-MCP",
+  "videos": [
+   {
+    "title": "Claude Code builds a rigged 3D samurai",
+    "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "VAST-AI-Research/UniRig",
+  "category": "AI tools and models",
+  "use": "Automatically rigs 3D models with a skeleton and skin weights.",
+  "can": [
+   "works on diverse shapes",
+   "successor project is SkinTokens"
+  ],
+  "url": "https://github.com/VAST-AI-Research/UniRig",
+  "videos": [
+   {
+    "title": "Five free repos for 3D in Blender",
+    "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
+   }
+  ]
+ },
+ {
+  "repo": "Vincentwei1021/mg-styles-15",
+  "category": "Prompts and references",
+  "use": "15 motion design styles with films, prompts and full source.",
+  "can": [
+   "copy a prompt",
+   "read the code",
+   "made by Claude Opus 5.5"
+  ],
+  "url": "https://github.com/Vincentwei1021/mg-styles-15",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "wheresryan22/anatomy",
+  "category": "Agent skills",
+  "use": "A skill that explains an idea as a detailed, working isometric object.",
+  "can": [
+   "SVG, WebGL and 3D figures",
+   "interactive"
+  ],
+  "url": "https://github.com/wheresryan22/anatomy",
+  "videos": [
+   {
+    "title": "Seven free skills for 3D scenes and animations",
+    "url": "https://www.instagram.com/reel/Dgv4mUzsYmi/"
+   }
+  ]
+ },
+ {
+  "repo": "wquguru/shisei",
+  "category": "Prompts and references",
+  "use": "A free mannequin pose library for AI image tools.",
+  "can": [
+   "280 poses, 5 angles",
+   "line art, clay, depth and normal maps",
+   "CC0"
+  ],
+  "url": "https://github.com/wquguru/shisei",
+  "videos": [
+   {
+    "title": "280 mannequin poses for image tools",
+    "url": "https://www.tiktok.com/@github.signals/video/7704203430671273237"
+   }
+  ]
+ },
+ {
+  "repo": "wrong-nebula/sculta",
+  "category": "3D and games",
+  "use": "A tiny 3D modeling engine for AI agents, an alternative to headless Blender.",
+  "can": [
+   "Rust",
+   "CLI, WASM, MCP server",
+   "boolean modeling",
+   "built-in renderer"
+  ],
+  "url": "https://github.com/wrong-nebula/sculta",
+  "videos": [
+   {
+    "title": "Sculta: a tiny 3D modeling engine for AI agents",
+    "url": "https://www.tiktok.com/@wutronic/video/7717537121816415501"
+   }
+  ]
+ },
+ {
+  "repo": "xikhar/papercraft",
+  "category": "Agent skills",
+  "use": "A skill for building games, pages and animations in a pop-up papercraft style.",
+  "can": [
+   "three.js method",
+   "paper lighting and sounds"
+  ],
+  "url": "https://github.com/xikhar/papercraft",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ },
+ {
+  "repo": "xikhar/playbanana3",
+  "category": "3D and games",
+  "use": "Turns one picture into a 3D scene you can orbit and relight.",
+  "can": [
+   "uses depth, normal and segment maps",
+   "runs in the browser",
+   "physics toys"
+  ],
+  "url": "https://github.com/xikhar/playbanana3",
+  "videos": [
+   {
+    "title": "Five free repos for Nano Banana 3",
+    "url": "https://www.tiktok.com/@nsaraevhq/video/7718352776631438614"
+   }
+  ]
+ },
+ {
+  "repo": "xinntao/Real-ESRGAN",
+  "category": "Images and video processing",
+  "use": "Upscales and restores images and video.",
+  "can": [
+   "photo and anime models",
+   "portable executables",
+   "Python"
+  ],
+  "url": "https://github.com/xinntao/Real-ESRGAN",
+  "videos": [
+   {
+    "title": "15 open-source repos for AI animation",
+    "url": "https://x.com/aikangarooking/status/2128327412958273636"
+   }
+  ]
+ }
+]

@@ -49,6 +49,10 @@
   .endslide[hidden]{display:none}
   .player{width:100%;height:100%;display:block;background:#111;object-fit:contain}
   .hit{position:absolute;left:0;right:0;top:0;bottom:52px;border:0;padding:0;margin:0;background:transparent;cursor:pointer}
+  .tip{position:fixed;z-index:50;width:max-content;max-width:min(320px,calc(100vw - 16px));background:#fff;color:#111;border:1px solid #ccc;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.16);padding:8px 10px;font-size:13px;line-height:1.4;pointer-events:none}
+  .tip[hidden]{display:none}
+  .tip p{margin:0}
+  .tip .can{margin-top:4px;color:#555;font-size:12px}
 </style>
 </head>
 <body>
@@ -1127,6 +1131,49 @@ document.querySelectorAll('.stage').forEach(function (stage) {
     })).then(function () { paint(saved); sortCards(); sortRail(); next(); });
   }
   if (fresh.length) next();
+})();
+</script>
+<div class="tip" id="repo-tip" role="tooltip" hidden></div>
+<script>
+(function () {
+  var tip = document.getElementById('repo-tip');
+  var info = {};
+  fetch('repos.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (list) {
+    list.forEach(function (e) { info[e.repo.toLowerCase()] = e; });
+  }).catch(function () {});
+  function show(row) {
+    var a = row.querySelector('a');
+    var m = a && a.href.match(/github\.com\/([^\/?#]+\/[^\/?#]+)/i);
+    var e = m && info[m[1].toLowerCase()];
+    if (!e) return;
+    tip.textContent = '';
+    var use = document.createElement('p');
+    use.textContent = e.use;
+    var can = document.createElement('p');
+    can.className = 'can';
+    can.textContent = e.can.join(' \u00b7 ');
+    tip.appendChild(use);
+    tip.appendChild(can);
+    tip.hidden = false;
+    var r = row.getBoundingClientRect();
+    var left = Math.max(8, Math.min(r.left, window.innerWidth - tip.offsetWidth - 8));
+    var top = r.top - tip.offsetHeight - 6;
+    if (top < 8) top = r.bottom + 6;
+    tip.style.left = left + 'px';
+    tip.style.top = top + 'px';
+  }
+  function hide() { tip.hidden = true; }
+  function rowOf(el) { return el && el.closest ? el.closest('.repo-row') : null; }
+  document.addEventListener('mouseover', function (ev) {
+    var row = rowOf(ev.target);
+    if (row) show(row); else hide();
+  });
+  document.addEventListener('focusin', function (ev) {
+    var row = rowOf(ev.target);
+    if (row) show(row); else hide();
+  });
+  document.addEventListener('mouseleave', hide);
+  window.addEventListener('scroll', hide, { passive: true });
 })();
 </script>
 </body>
