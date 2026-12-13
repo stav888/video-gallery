@@ -381,6 +381,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: lid-closed sessions for long agent runs; timer; experimental, Apple Silicon
 - Videos: [1](https://www.tiktok.com/@duncanrogoff/video/7712798119183912206)
 
+### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+- Use: Gives an AI agent one command line to search and read social sites, video transcripts and the web without paid API keys.
+- Can: Reddit, YouTube, X, GitHub, Bilibili and more; read only, MIT license; some sites reuse your browser sign-in
+- Videos: [1](https://www.tiktok.com/@jackroberts____/video/7718579880752958759)
+
 ### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
 - Use: Gives coding agents memory across sessions.
 - Can: takes notes while you work; loads relevant context next time; many agents supported

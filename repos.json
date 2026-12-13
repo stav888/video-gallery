@@ -1514,6 +1514,23 @@
   ]
  },
  {
+  "repo": "Panniantong/Agent-Reach",
+  "category": "Developer tools",
+  "use": "Gives an AI agent one command line to search and read social sites, video transcripts and the web without paid API keys.",
+  "can": [
+   "Reddit, YouTube, X, GitHub, Bilibili and more",
+   "read only, MIT license",
+   "some sites reuse your browser sign-in"
+  ],
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "videos": [
+   {
+    "title": "Let Claude read what people really say",
+    "url": "https://www.tiktok.com/@jackroberts____/video/7718579880752958759"
+   }
+  ]
+ },
+ {
   "repo": "pixijs/pixijs",
   "category": "Animation and graphics",
   "use": "A fast 2D WebGL and WebGPU engine for the web.",
