@@ -620,6 +620,10 @@
   "url": "https://github.com/facebookresearch/sam-3d-objects",
   "videos": [
    {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   },
+   {
     "title": "Five free repos for 3D in Blender",
     "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
    }
@@ -1099,6 +1103,23 @@
   ]
  },
  {
+  "repo": "lightningpixel/modly",
+  "category": "3D and games",
+  "use": "Desktop app that turns a photo into a 3D model with open models running on your own graphics card.",
+  "can": [
+   "image to 3D mesh",
+   "Windows, Linux and Apple Silicon Mac",
+   "NVIDIA or AMD GPU, MIT license"
+  ],
+  "url": "https://github.com/lightningpixel/modly",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
   "repo": "livliv-dev/player",
   "category": "Animation and graphics",
   "use": "A small web player for living 2.5D anime characters.",
@@ -1196,6 +1217,10 @@
   ],
   "url": "https://github.com/microsoft/TRELLIS.2",
   "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   },
    {
     "title": "Five free repos for 3D in Blender",
     "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"
@@ -1441,6 +1466,23 @@
   ]
  },
  {
+  "repo": "NVlabs/PartPacker",
+  "category": "3D and games",
+  "use": "NVIDIA research code that builds a 3D object from one image as separate editable parts.",
+  "can": [
+   "part-level 3D from one picture",
+   "about 10 GB GPU memory",
+   "non-commercial license only"
+  ],
+  "url": "https://github.com/NVlabs/PartPacker",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
   "repo": "openfilm/openfilm",
   "category": "Unavailable",
   "use": "Mentioned in a video, but GitHub returned not found when checked.",
@@ -1562,6 +1604,23 @@
   ]
  },
  {
+  "repo": "Seed3D/Puppeteer",
+  "category": "3D and games",
+  "use": "Adds a skeleton and skin weights to a 3D model and animates it guided by a video.",
+  "can": [
+   "automatic rigging and skinning",
+   "video-guided animation",
+   "FBX export"
+  ],
+  "url": "https://github.com/Seed3D/Puppeteer",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
   "repo": "sentfromspacevr/robust-weight-transfer",
   "category": "3D and games",
   "use": "A Blender add-on for smooth one-click weight transfer between meshes.",
@@ -1574,6 +1633,74 @@
    {
     "title": "Claude Code builds a rigged 3D samurai",
     "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "Tencent-Hunyuan/Hunyuan3D-2.1",
+  "category": "3D and games",
+  "use": "Tencent's model that turns one image into a textured 3D asset with realistic materials.",
+  "can": [
+   "image to 3D mesh and PBR textures",
+   "about 10 GB VRAM for shape, 29 GB with textures",
+   "license excludes the EU, UK and South Korea"
+  ],
+  "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
+  "repo": "Tencent-Hunyuan/HunyuanWorld-1.0",
+  "category": "3D and games",
+  "use": "Generates explorable 3D scenes from a sentence or an image.",
+  "can": [
+   "360 degree worlds exported as meshes",
+   "lite version for cards like a 4090",
+   "license excludes the EU, UK and South Korea"
+  ],
+  "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
+  "repo": "Tencent-Hunyuan/HY-Motion-1.0",
+  "category": "3D and games",
+  "use": "Turns a text prompt into skeleton-based 3D character animation.",
+  "can": [
+   "text to motion",
+   "24 to 26 GB VRAM listed",
+   "license excludes the EU, UK and South Korea"
+  ],
+  "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   }
+  ]
+ },
+ {
+  "repo": "TencentARC/Pixal3D",
+  "category": "3D and games",
+  "use": "Makes a detailed 3D model that stays closely aligned with the input picture.",
+  "can": [
+   "image to GLB, single or multiple views",
+   "low-VRAM mode",
+   "MIT license, online demo"
+  ],
+  "url": "https://github.com/TencentARC/Pixal3D",
+  "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
    }
   ]
  },
@@ -1638,6 +1765,10 @@
   ],
   "url": "https://github.com/VAST-AI-Research/UniRig",
   "videos": [
+   {
+    "title": "Ten GitHub repos for making 3D",
+    "url": "https://www.instagram.com/p/Dg4uV5KkpE3/"
+   },
    {
     "title": "Five free repos for 3D in Blender",
     "url": "https://www.tiktok.com/@saraevuploads/video/7711055918267436310"

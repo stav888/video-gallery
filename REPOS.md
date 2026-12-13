@@ -51,6 +51,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: automatic retopology; command line; C++
 - Videos: [1](https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918)
 
+### [lightningpixel/modly](https://github.com/lightningpixel/modly)
+- Use: Desktop app that turns a photo into a 3D model with open models running on your own graphics card.
+- Can: image to 3D mesh; Windows, Linux and Apple Silicon Mac; NVIDIA or AMD GPU, MIT license
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
 ### [lume/lume](https://github.com/lume/lume)
 - Use: Build 3D scenes with HTML elements.
 - Can: custom web components; CSS3D and WebGL mixed
@@ -61,10 +66,40 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: scenes, cameras, materials; WebGL and WebGPU
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636), [2](https://x.com/WasimShips/status/2126356476700610837), [3](https://x.com/aura_uniiiii/status/2126107363191234774)
 
+### [NVlabs/PartPacker](https://github.com/NVlabs/PartPacker)
+- Use: NVIDIA research code that builds a 3D object from one image as separate editable parts.
+- Can: part-level 3D from one picture; about 10 GB GPU memory; non-commercial license only
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
+### [Seed3D/Puppeteer](https://github.com/Seed3D/Puppeteer)
+- Use: Adds a skeleton and skin weights to a 3D model and animates it guided by a video.
+- Can: automatic rigging and skinning; video-guided animation; FBX export
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
 ### [sentfromspacevr/robust-weight-transfer](https://github.com/sentfromspacevr/robust-weight-transfer)
 - Use: A Blender add-on for smooth one-click weight transfer between meshes.
 - Can: clothing rigging; no manual weight painting
 - Videos: [1](https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918)
+
+### [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)
+- Use: Tencent's model that turns one image into a textured 3D asset with realistic materials.
+- Can: image to 3D mesh and PBR textures; about 10 GB VRAM for shape, 29 GB with textures; license excludes the EU, UK and South Korea
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
+### [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0)
+- Use: Generates explorable 3D scenes from a sentence or an image.
+- Can: 360 degree worlds exported as meshes; lite version for cards like a 4090; license excludes the EU, UK and South Korea
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
+### [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0)
+- Use: Turns a text prompt into skeleton-based 3D character animation.
+- Can: text to motion; 24 to 26 GB VRAM listed; license excludes the EU, UK and South Korea
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
+
+### [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D)
+- Use: Makes a detailed 3D model that stays closely aligned with the input picture.
+- Can: image to GLB, single or multiple views; low-VRAM mode; MIT license, online demo
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/)
 
 ### [Tripo-Developer/Tripo-Studio-MCP](https://github.com/Tripo-Developer/Tripo-Studio-MCP)
 - Use: Creates and exports 3D models with Tripo Studio from an AI agent.
@@ -101,7 +136,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects)
 - Use: Reconstructs 3D objects from a single photo.
 - Can: full 3D shape and texture of objects in real images; foundation model from Meta
-- Videos: [1](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/), [2](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
 
 ### [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe)
 - Use: Ready-made on-device machine learning for camera, audio and text.
@@ -111,12 +146,12 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2)
 - Use: Generates a textured 3D model from an image.
 - Can: high resolution; PBR materials; complex shapes
-- Videos: [1](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/), [2](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
 
 ### [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig)
 - Use: Automatically rigs 3D models with a skeleton and skin weights.
 - Can: works on diverse shapes; successor project is SkinTokens
-- Videos: [1](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
+- Videos: [1](https://www.instagram.com/p/Dg4uV5KkpE3/), [2](https://www.tiktok.com/@saraevuploads/video/7711055918267436310)
 
 ## Agent skills
 
