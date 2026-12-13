@@ -2101,6 +2101,23 @@
   ]
  },
  {
+  "repo": "xikhar/pixelcore",
+  "category": "Animation and graphics",
+  "use": "Agent skill that builds lit, layered, moving pixel art in code, from words, a photo or a sketch.",
+  "can": [
+   "seamless loops, stills, posters, characters and games",
+   "export to MP4 or GIF",
+   "MIT license"
+  ],
+  "url": "https://github.com/xikhar/pixelcore",
+  "videos": [
+   {
+    "title": "Moving pixel art from one sentence",
+    "url": "https://vt.tiktok.com/ZSGB86fqx/"
+   }
+  ]
+ },
+ {
   "repo": "xikhar/playbanana3",
   "category": "3D and games",
   "use": "Turns one picture into a 3D scene you can orbit and relight.",

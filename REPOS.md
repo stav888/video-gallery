@@ -397,6 +397,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: canvas and SVG; lines, shapes, fills
 - Videos: [1](https://www.instagram.com/reel/Dgt96WGPxAm/)
 
+### [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
+- Use: Agent skill that builds lit, layered, moving pixel art in code, from words, a photo or a sketch.
+- Can: seamless loops, stills, posters, characters and games; export to MP4 or GIF; MIT license
+- Videos: [1](https://vt.tiktok.com/ZSGB86fqx/)
+
 ## Audio
 
 ### [hexgrad/kokoro](https://github.com/hexgrad/kokoro)
