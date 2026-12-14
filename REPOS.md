@@ -46,6 +46,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: one-click export to desktop, mobile, web; MIT license
 - Videos: [1](https://x.com/WasimShips/status/2126356476700610837)
 
+### [gokayfem/video-to-physics](https://github.com/gokayfem/video-to-physics)
+- Use: Coding agent skill that rebuilds a clip, image or idea in Blender with physics that is solved and checked.
+- Can: measures the motion and lists what the footage gets physically wrong; rigid bodies, beams, fluids, fracture and granular scenes; needs Python, ffmpeg and Blender; generating new clips needs a paid fal key
+- Videos: [1](https://vt.tiktok.com/ZSGArySs7/)
+
 ### [hjwdzh/QuadriFlow](https://github.com/hjwdzh/QuadriFlow)
 - Use: Converts a triangle mesh into a clean quad mesh.
 - Can: automatic retopology; command line; C++

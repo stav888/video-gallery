@@ -839,6 +839,23 @@
   ]
  },
  {
+  "repo": "gokayfem/video-to-physics",
+  "category": "3D and games",
+  "use": "Coding agent skill that rebuilds a clip, image or idea in Blender with physics that is solved and checked.",
+  "can": [
+   "measures the motion and lists what the footage gets physically wrong",
+   "rigid bodies, beams, fluids, fracture and granular scenes",
+   "needs Python, ffmpeg and Blender; generating new clips needs a paid fal key"
+  ],
+  "url": "https://github.com/gokayfem/video-to-physics",
+  "videos": [
+   {
+    "title": "Fixing the physics in AI videos",
+    "url": "https://vt.tiktok.com/ZSGArySs7/"
+   }
+  ]
+ },
+ {
   "repo": "google-ai-edge/mediapipe",
   "category": "AI tools and models",
   "use": "Ready-made on-device machine learning for camera, audio and text.",
