@@ -483,6 +483,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: prototypes, websites, slides, images and video; team sharing; uses your coding agent
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
 
+### [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)
+- Use: Claude skill for websites with scroll-driven scenes, starting from the source of nine real builds.
+- Can: scroll films, layered parallax, self-drawing paths; screenshot checks on desktop and phone; instructions are MIT; the builds and assets belong to Scrolltide and may not be resold as templates
+- Videos: [1](https://vt.tiktok.com/ZSGAdYjYy/)
+
 ## Images and video processing
 
 ### [danielgatis/rembg](https://github.com/danielgatis/rembg)

@@ -1917,6 +1917,23 @@
   ]
  },
  {
+  "repo": "scrolltide/ai-studio-skill",
+  "category": "Diagrams and design",
+  "use": "Claude skill for websites with scroll-driven scenes, starting from the source of nine real builds.",
+  "can": [
+   "scroll films, layered parallax, self-drawing paths",
+   "screenshot checks on desktop and phone",
+   "instructions are MIT; the builds and assets belong to Scrolltide and may not be resold as templates"
+  ],
+  "url": "https://github.com/scrolltide/ai-studio-skill",
+  "videos": [
+   {
+    "title": "Landing pages that move as you scroll",
+    "url": "https://vt.tiktok.com/ZSGAdYjYy/"
+   }
+  ]
+ },
+ {
   "repo": "Seed3D/Puppeteer",
   "category": "3D and games",
   "use": "Adds a skeleton and skin weights to a 3D model and animates it guided by a video.",
