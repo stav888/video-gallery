@@ -449,7 +449,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 - Use: Gives an AI agent one command line to search and read social sites, video transcripts and the web without paid API keys.
 - Can: Reddit, YouTube, X, GitHub, Bilibili and more; read only, MIT license; some sites reuse your browser sign-in
-- Videos: [1](https://www.tiktok.com/@jackroberts____/video/7718579880752958759)
+- Videos: [1](https://vt.tiktok.com/ZSGSEok1J/), [2](https://www.tiktok.com/@jackroberts____/video/7718579880752958759)
 
 ### [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem)
 - Use: Gives coding agents memory across sessions.
