@@ -250,6 +250,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: finds generic patterns; sets a design direction; fixes screens pass by pass
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636)
 
+### [Jakeschincariol/youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill)
+- Use: Eleven skills for running a YouTube channel: scripts, titles, editing lists, retention, Shorts and niche research.
+- Can: scripts from 21 hook formulas; reads your retention export and transcripts; free, MIT license, no API key; you upload yourself
+- Videos: [1](https://vt.tiktok.com/ZSGSKaBAP/)
+
 ### [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill)
 - Use: Motion design principles for AI agents: timing, easing and choreography.
 - Can: works with CSS, Framer Motion and more; Disney animation principles for interfaces; MIT license

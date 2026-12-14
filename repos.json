@@ -1036,6 +1036,23 @@
   ]
  },
  {
+  "repo": "Jakeschincariol/youtube-agent-skill",
+  "category": "Agent skills",
+  "use": "Eleven skills for running a YouTube channel: scripts, titles, editing lists, retention, Shorts and niche research.",
+  "can": [
+   "scripts from 21 hook formulas",
+   "reads your retention export and transcripts",
+   "free, MIT license, no API key; you upload yourself"
+  ],
+  "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "videos": [
+   {
+    "title": "A skill pack for running a YouTube channel",
+    "url": "https://vt.tiktok.com/ZSGSKaBAP/"
+   }
+  ]
+ },
+ {
   "repo": "JamesDimachkie/make-the-film",
   "category": "Video creation",
   "use": "Short agent skill that guides a coding agent through making a short film with synced picture and sound from a plain brief.",
