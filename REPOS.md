@@ -322,6 +322,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: renders Bodymovin JSON; web, Android, iOS, React Native; lightweight vector animation
 - Videos: [1](https://x.com/aikangarooking/status/2128327412958273636), [2](https://x.com/WasimShips/status/2126356476700610837)
 
+### [alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)
+- Use: Coding agent skill that turns art styles into moving paintings and explainer animations.
+- Can: 36 art styles and 9 explainer animation grammars; reference code for narrated films; skill instructions are mostly in Chinese
+- Videos: [1](https://www.facebook.com/share/r/1MazcVbyQm/)
+
 ### [alexgreensh/anidoodle](https://github.com/alexgreensh/anidoodle)
 - Use: Makes hand-drawn style art and films written entirely as code.
 - Can: 32 styles; illustrations, explainers, launch films; code-made sound; same output every render
@@ -330,7 +335,12 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion)
 - Use: Agent skill for browser motion graphics: openers, promos and kinetic typography in one HTML file.
 - Can: plays in a browser, optional MP4 export; style brief based on your brand; MIT license
-- Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
+- Videos: [1](https://www.facebook.com/share/r/1MazcVbyQm/), [2](https://www.instagram.com/reel/DgDZhszkdxo/)
+
+### [cloveric/claude-drawing-skill](https://github.com/cloveric/claude-drawing-skill)
+- Use: Claude Code skill that paints pictures with code, with no image model.
+- Can: 83 styles such as ink wash, watercolour and stained glass; saves each stage as a draw-on GIF; runs on the CPU with numpy and Pillow, no API key
+- Videos: [1](https://www.facebook.com/share/r/1MazcVbyQm/)
 
 ### [CreateJS/TweenJS](https://github.com/CreateJS/TweenJS)
 - Use: A simple JavaScript library for tweening values and CSS.
@@ -584,6 +594,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Local tool that turns a YouTube link into vertical clips with captions, with no paid API key.
 - Can: finds and scores strong moments on your own computer; 9:16 cropping with face tracking and karaoke captions; needs Python 3.10+ and FFmpeg; a GPU is optional
 - Videos: [1](https://vt.tiktok.com/ZSG5owkhN/)
+
+### [CK42BB/vox-explainer-skill](https://github.com/CK42BB/vox-explainer-skill)
+- Use: Claude Code skill that turns one topic into a finished Vox-style explainer video.
+- Can: script, voiceover, keyframes, animation and music; assembles the film locally with ffmpeg; needs a paid Atlas Cloud API key, about $3-8 per minute of film
+- Videos: [1](https://www.facebook.com/share/r/1MazcVbyQm/)
 
 ### [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw)
 - Use: Takes a script all the way to a finished AI film, ad or drama.

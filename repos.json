@@ -200,6 +200,23 @@
   ]
  },
  {
+  "repo": "alchaincyf/huashu-art-motion",
+  "category": "Animation and graphics",
+  "use": "Coding agent skill that turns art styles into moving paintings and explainer animations.",
+  "can": [
+   "36 art styles and 9 explainer animation grammars",
+   "reference code for narrated films",
+   "skill instructions are mostly in Chinese"
+  ],
+  "url": "https://github.com/alchaincyf/huashu-art-motion",
+  "videos": [
+   {
+    "title": "Four repos for better-looking AI videos",
+    "url": "https://www.facebook.com/share/r/1MazcVbyQm/"
+   }
+  ]
+ },
+ {
   "repo": "alexgreensh/anidoodle",
   "category": "Animation and graphics",
   "use": "Makes hand-drawn style art and films written entirely as code.",
@@ -360,6 +377,10 @@
   "url": "https://github.com/bangtutorial/bang-motion",
   "videos": [
    {
+    "title": "Four repos for better-looking AI videos",
+    "url": "https://www.facebook.com/share/r/1MazcVbyQm/"
+   },
+   {
     "title": "Top ten video-making skills for Claude",
     "url": "https://www.instagram.com/reel/DgDZhszkdxo/"
    }
@@ -441,6 +462,23 @@
   ]
  },
  {
+  "repo": "CK42BB/vox-explainer-skill",
+  "category": "Video creation",
+  "use": "Claude Code skill that turns one topic into a finished Vox-style explainer video.",
+  "can": [
+   "script, voiceover, keyframes, animation and music",
+   "assembles the film locally with ffmpeg",
+   "needs a paid Atlas Cloud API key, about $3-8 per minute of film"
+  ],
+  "url": "https://github.com/CK42BB/vox-explainer-skill",
+  "videos": [
+   {
+    "title": "Four repos for better-looking AI videos",
+    "url": "https://www.facebook.com/share/r/1MazcVbyQm/"
+   }
+  ]
+ },
+ {
   "repo": "CloudAI-X/threejs-skills",
   "category": "Agent skills",
   "use": "Skill files that give Claude Code current knowledge of three.js for 3D scenes.",
@@ -454,6 +492,23 @@
    {
     "title": "Five Claude Code skills for animation",
     "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
+   }
+  ]
+ },
+ {
+  "repo": "cloveric/claude-drawing-skill",
+  "category": "Animation and graphics",
+  "use": "Claude Code skill that paints pictures with code, with no image model.",
+  "can": [
+   "83 styles such as ink wash, watercolour and stained glass",
+   "saves each stage as a draw-on GIF",
+   "runs on the CPU with numpy and Pillow, no API key"
+  ],
+  "url": "https://github.com/cloveric/claude-drawing-skill",
+  "videos": [
+   {
+    "title": "Four repos for better-looking AI videos",
+    "url": "https://www.facebook.com/share/r/1MazcVbyQm/"
    }
   ]
  },
