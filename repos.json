@@ -1,5 +1,22 @@
 [
  {
+  "repo": "4hmed1/MaxClipper",
+  "category": "Video creation",
+  "use": "Local tool that turns a YouTube link into vertical clips with captions, with no paid API key.",
+  "can": [
+   "finds and scores strong moments on your own computer",
+   "9:16 cropping with face tracking and karaoke captions",
+   "needs Python 3.10+ and FFmpeg; a GPU is optional"
+  ],
+  "url": "https://github.com/4hmed1/MaxClipper",
+  "videos": [
+   {
+    "title": "Turning YouTube videos into Shorts for free",
+    "url": "https://vt.tiktok.com/ZSG5owkhN/"
+   }
+  ]
+ },
+ {
   "repo": "achimala/dream-loop",
   "category": "Agent skills",
   "use": "Makes your agent build a great-looking game, app or scene by copying a generated target image until it matches.",

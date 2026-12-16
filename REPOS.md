@@ -580,6 +580,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 
 ## Video creation
 
+### [4hmed1/MaxClipper](https://github.com/4hmed1/MaxClipper)
+- Use: Local tool that turns a YouTube link into vertical clips with captions, with no paid API key.
+- Can: finds and scores strong moments on your own computer; 9:16 cropping with face tracking and karaoke captions; needs Python 3.10+ and FFmpeg; a GPU is optional
+- Videos: [1](https://vt.tiktok.com/ZSG5owkhN/)
+
 ### [dramaclaw/dramaclaw](https://github.com/dramaclaw/dramaclaw)
 - Use: Takes a script all the way to a finished AI film, ad or drama.
 - Can: storyboard, assets, video generation in one pipeline
