@@ -1242,6 +1242,10 @@
   "url": "https://github.com/kaomei/stickman-video-director",
   "videos": [
    {
+    "title": "Five free repos to upgrade GPT-6.3 Astra",
+    "url": "https://vt.tiktok.com/ZSGpLHo5u/"
+   },
+   {
     "title": "Three free ways to animate with Claude",
     "url": "https://www.tiktok.com/@saraev.clips/video/7712758133264846082"
    }
@@ -1504,6 +1508,24 @@
    {
     "title": "Astryx, a design system for agents",
     "url": "https://www.tiktok.com/@git.radar/video/7706009663698963733"
+   }
+  ]
+ },
+ {
+  "repo": "microsoft/markitdown",
+  "category": "Developer tools",
+  "use": "Python tool that converts PDF, PowerPoint, Word, Excel, images, audio, HTML and more into clean Markdown for LLMs.",
+  "can": [
+   "converts office files, PDFs, HTML, EPUB, ZIP and YouTube URLs",
+   "keeps headings, lists, tables and links",
+   "token-efficient text for AI",
+   "MIT license"
+  ],
+  "url": "https://github.com/microsoft/markitdown",
+  "videos": [
+   {
+    "title": "Five free repos to upgrade GPT-6.3 Astra",
+    "url": "https://vt.tiktok.com/ZSGpLHo5u/"
    }
   ]
  },
@@ -2056,6 +2078,24 @@
   ]
  },
  {
+  "repo": "sickn33/agentic-awesome-skills",
+  "category": "Agent skills",
+  "use": "Huge library of reusable AI agent skills (3,800+) for Claude Code, Codex, Cursor and Gemini CLI, with a local catalog, selection and installer.",
+  "can": [
+   "browse and install selected skills with a CLI",
+   "MCP server and plugins",
+   "local catalog search and plan preview",
+   "MIT license"
+  ],
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "videos": [
+   {
+    "title": "Five free repos to upgrade GPT-6.3 Astra",
+    "url": "https://vt.tiktok.com/ZSGpLHo5u/"
+   }
+  ]
+ },
+ {
   "repo": "Tencent-Hunyuan/Hunyuan3D-2.1",
   "category": "3D and games",
   "use": "Tencent's model that turns one image into a textured 3D asset with realistic materials.",
@@ -2171,6 +2211,24 @@
    {
     "title": "Claude Code builds a rigged 3D samurai",
     "url": "https://www.tiktok.com/@nicksaraev.extra/video/7715158640348400918"
+   }
+  ]
+ },
+ {
+  "repo": "upstash/context7",
+  "category": "Developer tools",
+  "use": "Gives AI coding assistants up-to-date, version-specific documentation and code examples for libraries, so answers do not rely on old training data.",
+  "can": [
+   "MCP server and CLI for docs lookup",
+   "pulls current docs for the libraries you use",
+   "works with Claude, ChatGPT and other agents",
+   "MIT license"
+  ],
+  "url": "https://github.com/upstash/context7",
+  "videos": [
+   {
+    "title": "Five free repos to upgrade GPT-6.3 Astra",
+    "url": "https://vt.tiktok.com/ZSGpLHo5u/"
    }
   ]
  },
@@ -2395,6 +2453,10 @@
   ],
   "url": "https://github.com/zanwei/design-dna",
   "videos": [
+   {
+    "title": "Five free repos to upgrade GPT-6.3 Astra",
+    "url": "https://vt.tiktok.com/ZSGpLHo5u/"
+   },
    {
     "title": "Five Claude Code skills for animation",
     "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"

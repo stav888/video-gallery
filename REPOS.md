@@ -295,6 +295,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: best practices for Claude Code, Codex, Cursor and others
 - Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/), [2](https://www.instagram.com/p/Dg0NxX9kSWk/), [3](https://x.com/WasimShips/status/2126356476700610837)
 
+### [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+- Use: Huge library of reusable AI agent skills (3,800+) for Claude Code, Codex, Cursor and Gemini CLI, with a local catalog, selection and installer.
+- Can: browse and install selected skills with a CLI; MCP server and plugins; local catalog search and plan preview; MIT license
+- Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/)
+
 ### [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing)
 - Use: Claude Code skills for marketing teams.
 - Can: 57 skills; ads, SEO, e-commerce and analytics audits; includes a Remotion video skill
@@ -313,7 +318,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [zanwei/design-dna](https://github.com/zanwei/design-dna)
 - Use: Extracts the look of a reference screen into a structured file, then builds a matching interface.
 - Can: from screenshots or URLs; colors, type, layout, effects; MIT license
-- Videos: [1](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
+- Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/), [2](https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597)
 
 ## Animation and graphics
 
@@ -461,6 +466,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: lid-closed sessions for long agent runs; timer; experimental, Apple Silicon
 - Videos: [1](https://www.tiktok.com/@duncanrogoff/video/7712798119183912206)
 
+### [microsoft/markitdown](https://github.com/microsoft/markitdown)
+- Use: Python tool that converts PDF, PowerPoint, Word, Excel, images, audio, HTML and more into clean Markdown for LLMs.
+- Can: converts office files, PDFs, HTML, EPUB, ZIP and YouTube URLs; keeps headings, lists, tables and links; token-efficient text for AI; MIT license
+- Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/)
+
 ### [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 - Use: Gives an AI agent one command line to search and read social sites, video transcripts and the web without paid API keys.
 - Can: Reddit, YouTube, X, GitHub, Bilibili and more; read only, MIT license; some sites reuse your browser sign-in
@@ -470,6 +480,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Gives coding agents memory across sessions.
 - Can: takes notes while you work; loads relevant context next time; many agents supported
 - Videos: [1](https://www.tiktok.com/@cindiezhu/video/7714984510345022721)
+
+### [upstash/context7](https://github.com/upstash/context7)
+- Use: Gives AI coding assistants up-to-date, version-specific documentation and code examples for libraries, so answers do not rely on old training data.
+- Can: MCP server and CLI for docs lookup; pulls current docs for the libraries you use; works with Claude, ChatGPT and other agents; MIT license
+- Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/)
 
 ## Diagrams and design
 
@@ -633,7 +648,7 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 ### [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)
 - Use: Turns a script into an animated stickman video.
 - Can: 20+ styles; voiceover, captions, sound; video-model or code engine
-- Videos: [1](https://www.tiktok.com/@saraev.clips/video/7712758133264846082)
+- Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/), [2](https://www.tiktok.com/@saraev.clips/video/7712758133264846082)
 
 ### [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)
 - Use: 99 film styles a coding agent can use to make films purely in code.
