@@ -895,6 +895,23 @@
   ]
  },
  {
+  "repo": "gitroomhq/postiz-app",
+  "category": "Publishing",
+  "use": "Open-source social media scheduler to plan, post and analyze content on many platforms.",
+  "can": [
+   "schedules posts to many social networks",
+   "self-hosted or cloud",
+   "AGPL-3.0 license"
+  ],
+  "url": "https://github.com/gitroomhq/postiz-app",
+  "videos": [
+   {
+    "title": "Free tools to clip videos with Claude Code",
+    "url": "https://vt.tiktok.com/ZSGTDC71G/"
+   }
+  ]
+ },
+ {
   "repo": "godotengine/godot",
   "category": "3D and games",
   "use": "A free 2D and 3D game engine.",
@@ -2443,6 +2460,23 @@
   ]
  },
  {
+  "repo": "yt-dlp/yt-dlp",
+  "category": "Developer tools",
+  "use": "Command-line tool that downloads video and audio from thousands of websites.",
+  "can": [
+   "downloads from thousands of sites",
+   "audio and video formats, subtitles and metadata",
+   "unlicensed public domain (The Unlicense)"
+  ],
+  "url": "https://github.com/yt-dlp/yt-dlp",
+  "videos": [
+   {
+    "title": "Free tools to clip videos with Claude Code",
+    "url": "https://vt.tiktok.com/ZSGTDC71G/"
+   }
+  ]
+ },
+ {
   "repo": "zanwei/design-dna",
   "category": "Agent skills",
   "use": "Extracts the look of a reference screen into a structured file, then builds a matching interface.",
@@ -2460,6 +2494,24 @@
    {
     "title": "Five Claude Code skills for animation",
     "url": "https://www.tiktok.com/@promptifexappofficial/photo/7713623788801379597"
+   }
+  ]
+ },
+ {
+  "repo": "zhouxiaoka/autoclip",
+  "category": "Video creation",
+  "use": "Local-first AI clipper: turns a link, file or live stream into vertical clips with speaker tracking, captions and covers, with an MCP server for agents.",
+  "can": [
+   "finds the best moments and cuts vertical clips",
+   "speaker tracking and burned-in captions",
+   "runs on your computer, optional offline models",
+   "MCP server for AI agents"
+  ],
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "videos": [
+   {
+    "title": "Free tools to clip videos with Claude Code",
+    "url": "https://vt.tiktok.com/ZSGTDC71G/"
    }
   ]
  }

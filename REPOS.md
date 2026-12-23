@@ -486,6 +486,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Can: MCP server and CLI for docs lookup; pulls current docs for the libraries you use; works with Claude, ChatGPT and other agents; MIT license
 - Videos: [1](https://vt.tiktok.com/ZSGpLHo5u/)
 
+### [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+- Use: Command-line tool that downloads video and audio from thousands of websites.
+- Can: downloads from thousands of sites; audio and video formats, subtitles and metadata; unlicensed public domain (The Unlicense)
+- Videos: [1](https://vt.tiktok.com/ZSGTDC71G/)
+
 ## Diagrams and design
 
 ### [Aryanutkarsh/SeeCode](https://github.com/Aryanutkarsh/SeeCode)
@@ -583,6 +588,11 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Uploads videos automatically to several social platforms.
 - Can: TikTok, YouTube, Bilibili, Douyin and more; command line; agent skill
 - Videos: [1](https://www.tiktok.com/@agilesingh/video/7704706431844633876)
+
+### [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app)
+- Use: Open-source social media scheduler to plan, post and analyze content on many platforms.
+- Can: schedules posts to many social networks; self-hosted or cloud; AGPL-3.0 license
+- Videos: [1](https://vt.tiktok.com/ZSGTDC71G/)
 
 ## Slides and documents
 
@@ -714,3 +724,8 @@ Descriptions are summaries of each repo's own README, not tested claims. Data: r
 - Use: Skill that turns a script and a finished voiceover into a synced motion-design explainer.
 - Can: word-level voice sync; motion recipe cards; noncommercial license; commercial use needs permission
 - Videos: [1](https://www.instagram.com/reel/DgDZhszkdxo/)
+
+### [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)
+- Use: Local-first AI clipper: turns a link, file or live stream into vertical clips with speaker tracking, captions and covers, with an MCP server for agents.
+- Can: finds the best moments and cuts vertical clips; speaker tracking and burned-in captions; runs on your computer, optional offline models; MCP server for AI agents
+- Videos: [1](https://vt.tiktok.com/ZSGTDC71G/)
